@@ -471,9 +471,11 @@ function fmtTentativas(lista){
 }
 let toastT; function toast(msg){ const t=$("toast"); t.textContent=msg; t.classList.add("on"); clearTimeout(toastT); toastT=setTimeout(()=>t.classList.remove("on"),2600); }
 
+// João 02/12: "CFMoto é sempre junto". As funções no ar ainda mandam "CF Moto"; sai daqui quando forem republicadas (repo já corrigido)
+const lerResposta = (r) => r.text().then(t => JSON.parse(t.replaceAll("CF Moto", "CFMoto"))).catch(()=>({ok:false, erro:"resposta-invalida"}));
 async function api(body){
   const r = await fetch(API, {method:"POST", headers:{"content-type":"application/json"}, body:JSON.stringify({...body, evento:EVENTO, token:S.token})});
-  const j = await r.json().catch(()=>({ok:false, erro:"resposta-invalida"}));
+  const j = await lerResposta(r);
   if (r.status === 401 && body.acao !== "login" && body.acao !== "evento") sair();
   return j;
 }
@@ -924,7 +926,7 @@ const VEREDITO = { valido:["Valeu","ok"], recebido:["Conferindo",""], duvida:["E
 async function apiDiv(body){
   const r = await fetch(API_DIV, {method:"POST", headers:{"content-type":"application/json"},
     body:JSON.stringify({...body, evento: EVENTO || (S.ev && S.ev.chave), token:S.token})});
-  const j = await r.json().catch(()=>({ok:false, erro:"resposta-invalida"}));
+  const j = await lerResposta(r);
   if (r.status === 401) sair();
   return j;
 }
