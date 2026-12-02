@@ -184,15 +184,18 @@
   <div class="abordar" id="btnMinhaMsg" style="margin-top:8px">
     <div style="display:flex;align-items:center;gap:10px">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"></path><path d="M13.5 6.5l4 4"></path></svg>
-      <span style="font-size:16px;font-weight:600">Minha mensagem do WhatsApp</span>
+      <span id="minhaMsgTitulo" style="font-size:16px;font-weight:600">Minha mensagem do WhatsApp</span>
     </div>
     <svg id="setaMinhaMsg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>
   </div>
   <div class="card oculto" id="minhaMsgBox" style="margin-top:8px">
+    <div id="minhaMsgAlt" class="oculto"></div>
+    <div id="minhaMsgEditar">
     <div class="ctx">É o texto que já vai escrito quando você toca em WhatsApp. Escreva do seu jeito. <b>[cliente]</b> vira o nome do cliente e <b>[loja]</b> o nome da loja.</div>
     <textarea id="minhaMsg" rows="6" maxlength="1000" style="width:100%;box-sizing:border-box;font:inherit;font-size:15px;padding:10px;border:1px solid #E5E7EB;border-radius:10px;resize:vertical"></textarea>
     <div class="ctx" id="minhaMsgStatus"></div>
     <div class="grid2"><button class="btn btn-sec" id="btnMsgPadrao">Voltar ao padrão</button><button class="btn btn-red" id="btnMsgSalvar">Salvar</button></div>
+    </div>
   </div>
   <div class="abordar" id="btnGuia" style="margin-top:8px;margin-bottom:8px">
     <div style="display:flex;align-items:center;gap:10px">
@@ -214,7 +217,7 @@
     <button class="btn btn-red" id="btnCadSalvar">Salvar e gerar convite</button>
     <div id="cadErro" class="oculto" style="color:var(--erro-tx);background:var(--erro-bg);border-radius:10px;padding:10px;font-size:15px"></div>
   </div>
-  <button class="btn btn-sec" id="btnCadastrar" style="margin-top:4px">+ Convidar alguém fora da lista</button>
+  <button class="btn btn-sec soConvite" id="btnCadastrar" style="margin-top:4px">+ Convidar alguém fora da lista</button>
   <div id="fimLista" class="oculto" style="margin-top:8px">
     <button class="btn btn-sec" id="btnMais">Pedir mais</button>
   </div>
@@ -395,20 +398,20 @@
       <p>Marcou errado? Dá pra corrigir depois, em <b>Feitos</b>.</p>
     </div></div>
 
-    <div class="passo"><div class="n">5</div><div>
+    <div class="passo soConvite"><div class="n">5</div><div>
       <h4>Mande o convite</h4>
       <p>Marcou interesse? Toque em <span class="mini z">Enviar convite pelo WhatsApp</span>.</p>
       <p>O cliente recebe um convite com QR Code pra mostrar quando chegar na loja.</p>
     </div></div>
 
-    <div class="passo"><div class="n">6</div><div>
+    <div class="passo"><div class="n" id="passoMais">6</div><div>
       <h4>Acabou a lista? Peça mais</h4>
       <p>Quando você tiver tentado todos ao menos uma vez (ligou ou mandou WhatsApp pelo app, mesmo sem resposta ainda), aparece o botão <span class="mini">Pedir mais</span> com novos clientes da sua loja.</p>
     </div></div>
 
     <div class="secao" style="margin-top:10px">Também dá pra</div>
 
-    <div class="passo"><div class="n">+</div><div>
+    <div class="passo soConvite"><div class="n">+</div><div>
       <h4>Convidar quem não está na lista</h4>
       <p>Cliente da oficina, amigo, parente. Toque em <span class="mini">+ Convidar alguém fora da lista</span>, ponha nome e celular, e ele já ganha convite.</p>
     </div></div>
@@ -418,7 +421,7 @@
       <p>Na aba <b>Placar</b> ficam seus números, seus interessados e o ranking.</p>
     </div></div>
 
-    <div class="passo"><div class="n">✓</div><div>
+    <div class="passo soConvite"><div class="n">✓</div><div>
       <h4>Fazer o check-in de quem chegou</h4>
       <p>Cliente chegou com convite? Aponte a câmera do seu celular pro QR Code dele. O Prospecta abre sozinho na tela certa. Aí é só tocar em <b>Confirmar chegada</b>.</p>
       <p>Quem convidou não faz o check-in do próprio cliente. Peça pra um colega.</p>
@@ -515,6 +518,15 @@ function sair(){ S = {token:null,col:null,ev:null,clientes:[],toque:{}}; ls.del(
   ["tela-lista","tela-placar","tela-checkin","tela-divulga","tela-visitas","rodape"].forEach(id => $(id).classList.add("oculto")); $("tela-login").classList.remove("oculto");
   $("btnSairVis").classList.add("oculto"); $("tela-visitas").classList.add("com-rodape"); }
 
+// dois primeiros nomes sem partícula, igual à função (João 02/12: "Matheus do")
+const ACENTO = { Joao: "João", Jose: "José" };
+const nomeCurtoDe = (n) => String(n || "").trim().split(/\s+/).filter(x => !/^(da|de|do|das|dos|e)$/i.test(x)).slice(0, 2).map(x => ACENTO[x] || x).join(" ");
+function semConvite(v){
+  S.semConvite = v;
+  document.querySelectorAll(".soConvite").forEach(e => e.classList.toggle("oculto", v));
+  if (v) $("cadastroBox").classList.add("oculto");
+  $("passoMais").textContent = v ? "5" : "6";
+}
 // ---------- lista ----------
 function cabecalho(){
   const onde = [S.col.loja, S.ev.nome, fmtData(S.ev.data_evento)].filter(Boolean).join(" · ");
@@ -527,12 +539,12 @@ function renderRoteiro(){
   const r = S.ev.roteiro || "O roteiro deste evento ainda não foi cadastrado.";
   const lojas = [...new Set(S.clientes.map(c => c.loja).filter(Boolean))];
   const chip = (t) => `<span class="chip">${t}</span>`;
-  const eu = (S.col.nome || "").split(" ").slice(0, 2).join(" ");
+  const eu = nomeCurtoDe(S.col.nome);
   const periodo = S.ev.periodo || fmtData(S.ev.data_evento) || "";
   const html = esc(r)
     .replace(/\{evento\}/g, esc(S.ev.nome || ""))
     .replace(/\{periodo\}/g, esc(periodo))
-    .replace(/\{colaborador\}/g, esc(eu))
+    .replace(/\{colaborador\}/g, (S.filaPorDono && S.col.sexo ? (S.col.sexo === "F" ? "a " : "o ") : "") + esc(eu))
     .replace(/\{cliente\}/g, chip("nome do cliente"))
     .replace(/\{loja\}/g, lojas.length === 1 ? lojas[0] : lojas.length === 0 ? (S.col.loja || chip("sua loja")) : chip("loja do card"));
   $("roteiro").innerHTML = html + '<div style="font-size:12px;color:var(--dim);margin-top:10px">É só um guia. Fale do seu jeito.</div>';
@@ -540,12 +552,22 @@ function renderRoteiro(){
 // ---------- minha mensagem do WhatsApp (João 12/10) ----------
 // Na tela: {colaborador}/{evento}/{periodo} já preenchidos; {cliente}/{loja} viram [cliente]/[loja]. Ao salvar volta pros marcadores.
 function msgParaTela(t){
-  const eu = (S.col.nome || "").split(" ").slice(0, 2).join(" ");
+  const eu = nomeCurtoDe(S.col.nome);
   return String(t || "").replace(/\{colaborador\}/g, eu).replace(/\{evento\}/g, S.ev.nome || "")
     .replace(/\{periodo\}/g, S.ev.periodo || fmtData(S.ev.data_evento) || "").replace(/\{cliente\}/g, "[cliente]").replace(/\{loja\}/g, "[loja]");
 }
 const msgDaTela = (t) => String(t || "").replace(/\[\s*cliente\s*\]/gi, "{cliente}").replace(/\[\s*loja\s*\]/gi, "{loja}").trim();
 function mostrarMinhaMsg(){
+  // João 02/12 (CL-C): evento com textos alternados mostra as versões no lugar do campo de editar
+  const alt = S.msgsAlternadas && S.msgsAlternadas.length ? S.msgsAlternadas : null;
+  $("minhaMsgTitulo").textContent = alt ? "Mensagens do WhatsApp" : "Minha mensagem do WhatsApp";
+  $("minhaMsgEditar").classList.toggle("oculto", !!alt); $("minhaMsgAlt").classList.toggle("oculto", !alt);
+  if (alt){
+    const art = S.col.sexo === "F" ? "a" : "o";
+    $("minhaMsgAlt").innerHTML = '<div class="ctx">O texto muda sozinho de um cliente para o outro. Dá para ajustar no WhatsApp antes de enviar.</div>' +
+      alt.map(t => `<div style="border-top:1px solid #E5E7EB;margin-top:10px;padding-top:10px;font-size:15px;line-height:1.45">${esc(msgParaTela(String(t).replace(/\{colaborador\}/g, art + " {colaborador}")))}</div>`).join("");
+    return;
+  }
   $("minhaMsg").value = msgParaTela(S.msgPropria || S.msgPadrao);
   $("minhaMsgStatus").textContent = S.msgPropria ? "Você está usando a sua mensagem." : "Você está usando a mensagem padrão do evento.";
   $("btnMsgPadrao").disabled = !S.msgPropria;
@@ -574,13 +596,13 @@ async function abrirLista(){
   // evento acabou com a sessão aberta: quem tem a aba Visitas segue nela (João 27/10)
   if (j && j.erro === "evento-encerrado"){ const v = await api({acao:"visitas"}).catch(()=>null); if (v && v.ok){ await abrirSoVisitas(); return; } }
   if (!j || !j.ok){ toast("Não consegui buscar sua lista" + (j ? ": " + j.erro : "")); return; }
-  S.clientes = j.clientes; render(); renderRoteiro();
+  S.filaPorDono = !!j.fila_por_dono; semConvite(!!j.sem_convite); if (j.sexo) S.col.sexo = j.sexo; S.clientes = j.clientes; render(); renderRoteiro();
   if (S.col && "recepcao" in j && !!S.col.recepcao !== !!j.recepcao){ S.col.recepcao = !!j.recepcao; ls.set("prospecta_sessao", {token:S.token, col:S.col, ev:S.ev, evento:EVENTO}); }
   $("abaCheckin").classList.toggle("oculto", ABAS_PAUSADAS || !(S.col && (S.col.recepcao || S.col.admin)));
   if ("loja_id" in j && S.col && (S.col.loja_id !== j.loja_id || S.col.loja !== j.loja)){   // carga do RH mudou a loja: atualiza sem pedir novo login
     S.col.loja_id = j.loja_id; S.col.loja = j.loja; ls.set("prospecta_sessao", {token:S.token, col:S.col, ev:S.ev, evento:EVENTO}); cabecalho(); render();
   }
-  S.gerente = !!j.gerente; S.msgPadrao = j.msg_padrao || (S.ev && S.ev.msg_whatsapp) || ""; S.msgPropria = j.msg_propria || null; mostrarMinhaMsg();
+  S.gerente = !!j.gerente; S.msgPadrao = j.msg_padrao || (S.ev && S.ev.msg_whatsapp) || ""; S.msgPropria = j.msg_propria || null; S.msgsAlternadas = j.msgs_alternadas || null; mostrarMinhaMsg();
   $("abaVisitas").classList.toggle("oculto", ABAS_PAUSADAS || !j.visitas);
   checarDivulga();
 }
@@ -604,7 +626,7 @@ function render(){
   $("feitosN").textContent = feitos.length; $("totalN").textContent = S.clientes.length;
   $("barra").style.width = S.clientes.length ? Math.round(feitos.length / S.clientes.length * 100) + "%" : "0%";
   const box = $("cards"); box.innerHTML = "";
-  if (!S.clientes.length){ box.innerHTML = '<div class="vazio">A fila da sua loja acabou. Fale com seu gestor.</div>'; }
+  if (!S.clientes.length){ box.innerHTML = S.filaPorDono ? '<div class="vazio">Você não tem clientes nesta lista.</div>' : '<div class="vazio">A fila da sua loja acabou. Fale com seu gestor.</div>'; }
   if (pend.length){ const h = document.createElement("div"); h.className = "secao"; h.textContent = "Pra ligar"; box.appendChild(h); pend.forEach(c => box.appendChild(cardPendente(c))); }
   if (feitos.length){ const h = document.createElement("div"); h.className = "secao"; h.textContent = "Feitos"; box.appendChild(h); feitos.forEach(c => box.appendChild(cardFeito(c))); }
   atualizarRodape();
@@ -672,14 +694,14 @@ function cardFeito(c){
   const dv = d.data_visita ? "vai dia " + d.data_visita.split("-").reverse().slice(0,2).join("/") : "";
   const cadastrado = c.origem === "cadastrado" || (c.contexto || "").startsWith("cadastrado por");
   const linha = (cadastrado ? "Cadastrado · " : "") + (ok ? ["Tem interesse", d.modelo, dv].filter(Boolean).join(" · ") : (ROTULO[d.desfecho] || ""));
-  if (ok && !c.convite && !c._buscandoConvite){
+  if (ok && !S.semConvite && !c.convite && !c._buscandoConvite){
     c._buscandoConvite = true;
     api({acao:"convite", id_cliente:c.id_cliente}).then(r => { if (r && r.ok){ c.convite = r.convite; render(); } }).catch(()=>{});
   }
   el.innerHTML = `${ok ? ICO.ok : ICO.x}<div style="display:flex;flex-direction:column;min-width:0;flex-grow:1"><div style="font-size:16px;font-weight:700">${esc(c.nome)}</div><div style="font-size:13px;color:var(--dim)">${esc(linha)}</div></div>
     <button class="corrigir" style="background:none;border:0;color:var(--dim);font-size:13px;text-decoration:underline;font-family:inherit;cursor:pointer;padding:6px">corrigir</button>`;
-  if (ok){
-    el.classList.add("ganho");
+  if (ok) el.classList.add("ganho");
+  if (ok && !S.semConvite){
     const box = document.createElement("div"); box.className = "convite"; box.style.width = "100%";
     const cv = c.convite;
     const kEnv = ((S.ev && S.ev.chave) || EVENTO || "") + ":" + c.id_cliente;
@@ -767,7 +789,7 @@ async function abrirPlacar(){
   const j = await api({acao:"placar"}).catch(()=>null);
   if (!j || !j.ok){ toast("Não consegui carregar o placar"); return; }
   const p = j.placar;
-  $("tiles").innerHTML = [["clientes",p.clientes||0,""],["tentativas",p.toques,""],["sem sucesso",p.sem_sucesso||0,""],["interesses",p.interesses,"color:var(--green)"],["sem interesse",p.sem_interesse||0,""],["comparecidos",p.comparecidos||0,"color:var(--red)"]]
+  $("tiles").innerHTML = [["clientes",p.clientes||0,""],["tentativas",p.toques,""],["sem sucesso",p.sem_sucesso||0,""],["interesses",p.interesses,"color:var(--green)"],["sem interesse",p.sem_interesse||0,""],["comparecidos",p.comparecidos||0,"color:var(--red)"]].filter(x => !S.semConvite || x[0] !== "comparecidos")
     .map(([l,v,st]) => `<div class="tile"><b style="${st}">${v}</b><span>${l}</span></div>`).join("");
   const li = $("listaInteresses");
   li.innerHTML = (j.interesses || []).length ? j.interesses.map(i => { let [tx,cl] = STATUS[i.status] || [i.status,""]; const dt = i.horario ? new Date(i.horario) : null;
@@ -836,7 +858,7 @@ async function carregarTime(loja){
   const ps = j.pessoas || [], ativos = ps.filter(p => p.clientes > 0 || p.tentativas > 0), parados = ps.filter(p => !(p.clientes > 0 || p.tentativas > 0));
   const soma = (k) => ps.reduce((a, p) => a + (p[k] || 0), 0);
   $("timeTiles").innerHTML = [["começaram", `${ativos.length}/${ps.length}`, ""], ["tentativas", soma("tentativas"), ""], ["interesses", soma("interesses"), "color:var(--green)"],
-    ["abriram convite", soma("abertos"), ""], ["confirmaram", soma("confirmados"), ""], ["compareceram", soma("comparecidos"), "color:var(--red)"]]
+    ["abriram convite", soma("abertos"), ""], ["confirmaram", soma("confirmados"), ""], ["compareceram", soma("comparecidos"), "color:var(--red)"]].slice(0, S.semConvite ? 3 : 6)
     .map(([l,v,st]) => `<div class="tile"><b style="${st}">${v}</b><span>${l}</span></div>`).join("");
   const linha = (p) => {
     const det = [`${p.clientes} clientes`, `${p.tentativas} tentativas`, `${p.feitos} feitos`, p.sem_interesse ? `${p.sem_interesse} sem interesse` : "",
@@ -1221,7 +1243,7 @@ $("btnSairVis").onclick = () => { if (confirm("Sair do Prospecta neste aparelho?
   // link de grupo (?e=black) com sessão salva num evento do grupo (black-royal-nov26): abre direto nele
   if (EVENTO && s0 && s0.token && s0.evento && s0.evento.startsWith(EVENTO + "-")) EVENTO = s0.evento;
   const j = await api({acao:"evento", ...(EVENTO ? {} : {codigo: CHECKIN_URL.slice(0,6)})}).catch(()=>({ok:false, erro:"rede"}));
-  if (j.ok){ EVENTO = j.evento.chave; $("eventoNome").textContent = j.evento.nome + (j.evento.ativo ? "" : " (encerrado)"); }
+  if (j.ok){ EVENTO = j.evento.chave; semConvite(!!j.evento.sem_convite); $("eventoNome").textContent = j.evento.nome + (j.evento.ativo ? "" : " (encerrado)"); }
   // sem evento ativo o login segue aberto: quem tem a aba Visitas entra nela; o resto recebe o erro do login (João 27/10)
   else if (j.erro === "evento-nao-encontrado" && !EVENTO){ $("eventoNome").textContent = "Nenhum evento agora"; }
   else { $("eventoNome").textContent = j.erro === "varios-eventos-ativos" ? "Peça o link do seu evento ao gestor" : j.erro === "rede" ? "Sem conexão" : "Link inválido"; $("btnEntrar").disabled = !EVENTO; }
