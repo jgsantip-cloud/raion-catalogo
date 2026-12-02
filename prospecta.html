@@ -292,7 +292,7 @@
   <div class="fmt-seg oculto" id="fmtSeg"><button data-f="status">📱 Status / Story</button><button data-f="feed">🖼️ Feed</button></div>
   <div id="divConteudos" style="display:flex;flex-direction:column;gap:12px"></div>
 
-  <div class="card" style="margin-top:16px">
+  <div class="card soPrint" style="margin-top:16px">
     <div style="display:flex;flex-direction:column;gap:4px">
       <div style="font-size:18px;font-weight:700">Postou? Manda o print</div>
       <div class="ctx">Tire o print logo depois de postar, na tela do seu status ou story.</div>
@@ -306,13 +306,13 @@
     <div id="divPostsHoje"></div>
   </div>
 
-  <div class="lista-card" style="margin-top:16px">
+  <div class="lista-card soPrint" style="margin-top:16px">
     <h3>Minha meta <small id="metaResumo"></small></h3>
     <div class="dias" id="divDias" style="padding:4px 0 12px"></div>
     <div class="ctx" id="metaFrase" style="padding-bottom:12px"></div>
   </div>
 
-  <div class="lista-card" style="margin-top:16px">
+  <div class="lista-card soPrint" style="margin-top:16px">
     <h3>Ranking das lojas <small>% da equipe na meta</small></h3>
     <div id="divLojas"></div>
   </div>
@@ -431,7 +431,7 @@
 
     <div class="passo oculto" id="guiaDivulgar"><div class="n">↗</div><div>
       <h4>Divulgar o evento</h4>
-      <p>Na aba <b>Divulgar</b> tem a arte do dia pra postar no status ou no story. Postou, manda o print ali mesmo.</p>
+      <p>Na aba <b>Divulgar</b> tem a arte do dia pra postar no status ou no story.<span class="soPrint"> Postou, manda o print ali mesmo.</span></p>
     </div></div>
 
     <button class="btn btn-red" id="guiaOk" style="margin-top:10px">Entendi</button>
@@ -524,6 +524,7 @@ const nomeCurtoDe = (n) => String(n || "").trim().split(/\s+/).filter(x => !/^(d
 function semConvite(v){
   S.semConvite = v;
   document.querySelectorAll(".soConvite").forEach(e => e.classList.toggle("oculto", v));
+  document.querySelectorAll(".soPrint").forEach(e => e.classList.toggle("oculto", v));   // João 02/12: no Divulgar dessa ação, sem print
   if (v) $("cadastroBox").classList.add("oculto");
   $("passoMais").textContent = v ? "5" : "6";
 }
@@ -937,7 +938,7 @@ async function abrirDivulga(){
   $("quem3").textContent = S.col.nome; $("ondeQuando3").textContent = [S.ev.nome, S.col.loja].filter(Boolean).join(" · ");
   await checarDivulga();
   if (!S.div){ toast(DIV_ERRO["sem-campanha"]); return; }
-  renderConteudos(); await renderMeta();
+  renderConteudos(); if (!S.semConvite) await renderMeta();
 }
 // formato da arte pelo nome do arquivo (…_status_9x16.jpg / …_feed_4x5.jpg); sem marca = aparece nos dois
 function fmtDaArte(c){ const u = String(c.url || ""); return /status_9x16/.test(u) ? "status" : /feed_4x5/.test(u) ? "feed" : ""; }
@@ -981,7 +982,7 @@ async function compartilhar(c, b){
     const file = new File([blob], `divulga-${c.id}.${ext}`, {type: blob.type});
     if (navigator.canShare && navigator.canShare({files:[file]})){
       await navigator.share({files:[file]});
-      toast(copiou ? "Pronto! Se for postar no status do WhatsApp ou no feed, a legenda já está copiada, é só colar. No story não precisa." : "Pronto! Depois manda o print.");
+      toast(copiou ? "Pronto! Se for postar no status do WhatsApp ou no feed, a legenda já está copiada, é só colar. No story não precisa." : S.semConvite ? "Pronto!" : "Pronto! Depois manda o print.");
     } else {
       baixarArte(blob, file.name);
       toast("Seu navegador não compartilha direto. Baixei a arte: poste do rolo da câmera.");
