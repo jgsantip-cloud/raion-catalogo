@@ -509,16 +509,14 @@ async function abrirGerente(loja){
   $("gPorLoja").querySelectorAll("[data-loja]").forEach(x => x.onclick = () => abrirGerente(+x.dataset.loja));
   $("gLoja").classList.toggle("oculto", j.lojas.length < 2);
   const r = j.resumo;
-  // Larissa 06/11: filtrando um consultor, mostra também o que está livre na fila da loja (sem dono), que ele pode pegar
   // Larissa 06/11: no lugar de "sem contato", os que foram trabalhados e tiveram o contato remarcado para frente (retorno)
   const hojeL = new Date(Date.now() - 3 * 3600000).toISOString().slice(0, 10);
   const futuros = j.cards.filter(c => c.retorno_em && c.retorno_em > hojeL).length;
-  let livres = j.cards.filter(c => !c.dono).length;
-  if (S.gCons) { const g = await api({acao:"gerente", loja: S.gLoja || undefined, mes: S.gMes || undefined}).catch(()=>null); livres = g && g.ok ? g.cards.filter(c => !c.dono).length : null; }
   // ordem pedida pela Larissa (16/11, pedido 229), de três em três; embaixo da fila, quantos trabalhados vieram dela
   const sub = (n) => n == null ? "" : `<small style="display:block;font-size:12px;color:var(--dim);margin-top:4px">${n} trabalhado${n === 1 ? "" : "s"} daqui</small>`;
   // "agora" em vermelho (Larissa, 19/11, pedido 260): a fila é só a de hoje; os trabalhados do mês ficam embaixo
-  $("gTiles").innerHTML = [[S.gCons ? 'na fila dele <span style="color:var(--red)">agora</span>' : "na fila",j.cards.length,"",sub(r.trab_fila_dele)],["livres na loja", livres ?? "—", "",sub(r.trab_fila_loja)],["trabalhados",r.trabalhados ?? 0,""],
+  // Larissa 04/12 (pedido 452): sai o quadro "livres na loja"; o robô reparte toda madrugada o que fica sem dono entre os consultores
+  $("gTiles").innerHTML = [[S.gCons ? 'na fila dele <span style="color:var(--red)">agora</span>' : "na fila",j.cards.length,"",sub(r.trab_fila_dele)],["trabalhados",r.trabalhados ?? 0,""],
     ["solicitaram contato futuro",futuros,""],["recusou",r.recusou,""],["agendou",r.agendou,""],
     ["compareceram",r.confirmados,"color:var(--green)"],["não vieram",r.nao_veio || 0,"color:var(--red)"],["expirou",r.expirou,""],
     ["voltou sozinho",r.voltou_sozinho,""]]
