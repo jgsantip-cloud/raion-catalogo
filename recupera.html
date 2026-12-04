@@ -308,8 +308,8 @@ function render(){
   $("pendN").textContent = f.meus.length;
   $("abaMeus").classList.toggle("ativa", S.aba === "meus"); $("abaLoja").classList.toggle("ativa", S.aba === "loja");
   $("explica").textContent = S.aba === "meus"
-    ? "Clientes que você atendeu na última revisão, e os que você pegou da loja." + (S.aguardando ? ` ${S.aguardando} com retorno marcado pra frente.` : "")
-    : "Sem dono: o consultor saiu ou não mexeu em 2 dias úteis. Abriu, é seu por 2 dias úteis; ligou, é seu.";
+    ? "Clientes que você atendeu na última revisão, e os que o robô passou pra você da fila da loja." + (S.aguardando ? ` ${S.aguardando} com retorno marcado pra frente.` : "")
+    : "Toda madrugada o robô passa os clientes sem dono para os consultores da loja (quem tem menos recebe primeiro); parado 2 dias úteis, passa pra outro. Aqui fica só o que entrou no dia. Abriu, é seu por 2 dias úteis; ligou, é seu.";
   // filtro por MÊS DO DESCARTE (João 23/09): um mês por vez, pra ninguém ver 50 clientes acumulados de uma vez
   const todos = S.aba === "meus" ? f.meus : f.loja;
   const mesDe = (c) => String(c.descartado_em).slice(0, 7);
