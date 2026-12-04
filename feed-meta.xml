@@ -78,58 +78,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
-    <vehicle_id>2892627</vehicle_id>
-    <title>Nissan KICKS 1.6 16V FLEXSTART ADVANCE XTRONIC</title>
-    <description>Somos um grupo de 13 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Certificado de Km Real, Laudo Cautelar e possibilidade de até 3 anos de Garantia (Consulte Condições). 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Nissan%20KICKS%201.6%2016V%20FLEXSTART%20ADVANCE%20XTRONIC%202024%20%28c%C3%B3d.%202892627%29.%20%5BCATALOGO-META-KEIKO-NOVA-IGUACU%5D</url>
-    <make>Nissan</make>
-    <model>KICKS</model>
-    <year>2024</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>16995</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>103890.00 BRL</price>
-    <exterior_color>Vermelho</exterior_color>
-    <fuel_type>FLEX</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SUV</body_style>
-    <trim>1.6 16V FLEXSTART ADVANCE XTRONIC</trim>
-    <custom_label_0>DISPONIVEL</custom_label_0>
-    <dealer_name>Nissan Keiko - Nova Iguaçu</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2892627.jpg?v=096a857c</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2892627/photos/yEgTnl1ogvuntTiZeVoo12mnezMq7mpF.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2892627/photos/Ou0S915RrB4V7bZHzquNOS1b9zaNW7BV.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2892627/photos/DkAKVK9eyW8OGP7NDwXt7OkC7UjIQ6xx.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">GOVERNADOR ROBERTO SILVEIRA, 217</component>
-      <component name="city">Nova Iguaçu</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">26210-210</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>GOVERNADOR ROBERTO SILVEIRA, 217</street_address>
-    <city>Nova Iguaçu</city>
-    <region>RJ</region>
-    <postal_code>26210-210</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
     <vehicle_id>2782048</vehicle_id>
     <title>Nissan KICKS 1.0 TURBO FLEX PLATINUM DCT</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -494,6 +442,97 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     </image>
     <image>
       <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/pAFcUjBd14ep3AMMxyFeMiqXCbQyFQMU.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">WASHINGTON LUIZ, 1375</component>
+      <component name="city">Duque de Caxias</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">25085-008</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>WASHINGTON LUIZ, 1375</street_address>
+    <city>Duque de Caxias</city>
+    <region>RJ</region>
+    <postal_code>25085-008</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
+    <vehicle_id>2916489</vehicle_id>
+    <title>Hyundai HB20 1.0 12V FLEX LIMITED MANUAL</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Hyundai%20HB20%201.0%2012V%20FLEX%20LIMITED%20MANUAL%202024%20%28c%C3%B3d.%202916489%29.%20%5BCATALOGO-META-KEIKO-DUQUE-DE-CAXIAS%5D</url>
+    <make>Hyundai</make>
+    <model>HB20</model>
+    <year>2024</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>36134</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>74890.00 BRL</price>
+    <exterior_color>Prata</exterior_color>
+    <fuel_type>FLEX</fuel_type>
+    <transmission>MANUAL</transmission>
+    <body_style>HATCHBACK</body_style>
+    <trim>1.0 12V FLEX LIMITED MANUAL</trim>
+    <custom_label_0>DISPONIVEL</custom_label_0>
+    <dealer_name>Nissan Keiko - Duque de Caxias</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2916489.jpg?v=a9f9ca95</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/XEClZ1J1IgGQTvr1k1gKFVbIzgTcn85H.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/NQ50MdPu14VqPLB60Igt1jeXAuAieYmQ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/MpXe7VAIqu13cTBOhz6sJZ6vLVNTYULB.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/lCA9vDrFXf6IZjG2wToJiArx87oOWUax.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/Fsdn5DANK6K3K47WrURLgTSbPAzNvDzv.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/LSR4S9pANp1R5hHvj0SJpaC6iCm3eg28.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/AmGPNXk7N0qo4xcO8mqjNqe0YTdfSsWR.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/XKbLS4zhVezAnRYwKpA2uGzaSvzvO2Fj.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/FcPzBV6celAl4rSbhhT4KxVbyTvkQacp.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/orQw7UAvKyKFQoTVKwNjSBE0RehGw4DO.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/KAkSJPmYWIKwSyRboPSnVx3CvVoGIwzu.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/EDwz7SnxP58s3oIYWvbrKL5C2mL2KkaR.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/1EUaUMvXoOgTIWhop15q8t8w7xpXKTH1.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/Rz5VUOYnHVDCBP6GieibVa5RYk2wefZ4.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/PzvyV3iJqQlc4W4Y1e7oOSmkimWYLWDp.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2916489/photos/R8PRkOtciN1326o94xgXscdON3pWXFEW.jpg</url>
     </image>
     <address format="simple">
       <component name="addr1">WASHINGTON LUIZ, 1375</component>
@@ -1234,109 +1273,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     </image>
     <image>
       <url>https://s3.agsistema.net/6625/vehicles/2794924/photos/WQQwidUjaCPa5Y2qD9TyhixidPuE3Q5n.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">FRANCISCO DA CRUZ NUNES, 4830</component>
-      <component name="city">Niterói</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">24350-310</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>FRANCISCO DA CRUZ NUNES, 4830</street_address>
-    <city>Niterói</city>
-    <region>RJ</region>
-    <postal_code>24350-310</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
-    <vehicle_id>2805787</vehicle_id>
-    <title>Ford RANGER 2.2 BLACK 4X2 CD 16V DIESEL 4P AUTOMÁTICO</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Ford%20RANGER%202.2%20BLACK%204X2%20CD%2016V%20DIESEL%204P%20AUTOM%C3%81TICO%202023%20%28c%C3%B3d.%202805787%29.%20%5BCATALOGO-META-NATSU-NITEROI%5D</url>
-    <make>Ford</make>
-    <model>RANGER</model>
-    <year>2023</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>84548</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>139890.00 BRL</price>
-    <exterior_color>Preto</exterior_color>
-    <fuel_type>DIESEL</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>TRUCK</body_style>
-    <trim>2.2 BLACK 4X2 CD 16V DIESEL 4P AUTOMÁTICO</trim>
-    <custom_label_0>DISPONIVEL</custom_label_0>
-    <dealer_name>Mitsubishi Natsu - Niterói</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2805787.jpg?v=fd1794e3</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/AiPkHt5ftAyPYlRSLEZDbh31xvhbgnpc.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/ALLXcM9USlSlPg4dFLAlJEljXvV3Vaie.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/tVJcD0DBxiNcyOMcUR274jGXlid2scpl.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/Zp9S6U16kyhgMNGjm2FJCcEJPNfSQ8uX.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/DybKD9mSm9ZszDknvvgTPM9Vsd6mPk9r.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/Npkrj1cK7mScO6JIbAuqs8IStPDEcWaE.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/PkQwjVQx6FyikylihE8a2zQ15Wqy7QS7.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/bKABgfcCxe8Ci2CcDZLdj48fjRLVEjJu.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/0BC2bLlmfPRmQ92hFjdHP6uAeMdMjtZv.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/DadPSqz2n34VsSfEOVg2HdC35Snedgfg.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/9mGvYuZWT49FIr7GFDUnQhRcWNbXALCS.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/qyy5MZsG1sLAflqIxlaAh6R0kbw8zM0l.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/FpJ5WO76QAEMhNyyw25AEYsppMZtW8iD.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/WPrgQonJ4cL17SzzvJrUBoSrelttW3Xy.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/bUMsAFARzwVuOBzFsBwJFk37ZiXJDqow.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/mCfcOyCTuyLBOL7arRxYUsXSm8MZ6ayA.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/AbLgBJkiFtDzXHFRkyUvTqC3pwHetts7.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/sxouKaBznaA8k471TTXwYkaDUp0BWA4m.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/JnywPS8QTUSsCuAR9SPuw9RwlmvbYYtR.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/Meqs2XN2WiYq9ygr9mXeFDzfI2zpMP87.jpg</url>
     </image>
     <address format="simple">
       <component name="addr1">FRANCISCO DA CRUZ NUNES, 4830</component>
@@ -2234,91 +2170,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
-    <vehicle_id>2884050</vehicle_id>
-    <title>Mitsubishi ASX 2.0 MIVEC FLEX HPE AWD CVT</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Mitsubishi%20ASX%202.0%20MIVEC%20FLEX%20HPE%20AWD%20CVT%202020%20%28c%C3%B3d.%202884050%29.%20%5BCATALOGO-META-RAION-BARRA%5D</url>
-    <make>Mitsubishi</make>
-    <model>ASX</model>
-    <year>2020</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>72093</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>95890.00 BRL</price>
-    <exterior_color>Azul</exterior_color>
-    <fuel_type>FLEX</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SUV</body_style>
-    <trim>2.0 MIVEC FLEX HPE AWD CVT</trim>
-    <custom_label_0>DISPONIVEL</custom_label_0>
-    <dealer_name>Mitsubishi Raion - Barra</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2884050.jpg?v=571fd01b</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/dzId5IlDqWeBzkLXckzZV5ZueaPlQFaK.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/p85R5FJ8LiSaox6Nowt2S7QFFdQZdf5E.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/56dbZBA2pE4eFu6lv3SGecbvpQCVFpOi.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/qgkhq48Bf3YFWzIvoIWB9d6Dte5aIUTv.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/ZSmWK1IX2h8caky0wY1mlCuLT5yM8AQ4.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/W5csfvYGOgScMDPyce9iStZZce94U37M.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/hWQOqydSQy2AQ7vUwPG8OMu0YYRcOg7W.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/x3YANf7xf6lRF4v6qpGTTOnXQHKIFdkw.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/a2C3eZpuDR2QjdmqIG7J1erUEREm5sYY.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/Suk4IArGyW2pu0psHhbQBwA0wWYGcq8O.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/8v5A54RPW9w3ivifja5kdZUOTCkE6DRU.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/eTGhscu2O2AgSP395vIrODpYSY8q6I18.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/4koa1wMfaSHCIUgHc8EIQms2yPr7scVp.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/tQbTftnQzfmToiWAuUYw5Mr3EhysgxKw.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">Av das Américas, 1730</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">22640-101</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>Av das Américas, 1730</street_address>
-    <city>Rio de Janeiro</city>
-    <region>RJ</region>
-    <postal_code>22640-101</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
     <vehicle_id>2887836</vehicle_id>
     <title>Citroen C3 AIRCROSS 1.0 TURBO 200 FLEX SHINE 7L CVT</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -2489,91 +2340,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
-    <vehicle_id>2901166</vehicle_id>
-    <title>Suzuki VITARA 1.6 16V GASOLINA 4YOU AUTOMÁTICO</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Suzuki%20VITARA%201.6%2016V%20GASOLINA%204YOU%20AUTOM%C3%81TICO%202019%20%28c%C3%B3d.%202901166%29.%20%5BCATALOGO-META-RAION-BARRA%5D</url>
-    <make>Suzuki</make>
-    <model>VITARA</model>
-    <year>2019</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>45567</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>79890.00 BRL</price>
-    <exterior_color>Azul</exterior_color>
-    <fuel_type>GASOLINE</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SUV</body_style>
-    <trim>1.6 16V GASOLINA 4YOU AUTOMÁTICO</trim>
-    <custom_label_0>DISPONIVEL</custom_label_0>
-    <dealer_name>Mitsubishi Raion - Barra</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2901166.jpg?v=56ba944d</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/MwJrOQc9u0gclcT19ATVCuOW9zMYrNrt.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/EpU91sTDIRLFbSSu9QPGQDCtU6PaShLD.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/lEYulzJ6PzcNetcVVUrvFbNZCKHJyg6M.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/iiItj7njuyfBz5RopWjzxmRdWm4SXOva.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/ZCpKQiIRQfJH8bFFgdKsoVNlKgrK3fhQ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/XIH5LhgLhqxVkT7OWXuIJj4i9raTBFdD.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/L8lgI54xpPlpBzzDycue0nh3XhC4n0Q2.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/trIItHYUB0dAMNfoTixPvjIzffjSpBJa.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/5l8mMhGPh1vvTT2DpEryI4Owy4ZjETH1.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/AS1nej4mwhdv3iZ8eXmA8m2LBsvUopIY.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/3R2qTOii6vWDbDYaVoRtzV19bzuLICIw.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/ZfCy5nOIqPeAtzGMGtpRCssHi28nprlH.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/3EWim5HLZI47gwyNCauRzWakf5ZWhjX8.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/fdktMV6GBg4wlnDD9qKP2XpfSmPcG0hc.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">Av das Américas, 1730</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">22640-101</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>Av das Américas, 1730</street_address>
-    <city>Rio de Janeiro</city>
-    <region>RJ</region>
-    <postal_code>22640-101</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
     <vehicle_id>2912529</vehicle_id>
     <title>Kia SPORTAGE 2.0 EX 4X2 16V FLEX 4P AUTOMÁTICO</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -2705,12 +2471,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     </image>
     <image>
       <url>https://s3.agsistema.net/6699/vehicles/2765624/photos/NINwvs06Q9DQtGI0RGB5WPxIWwSf1SHp.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6699/vehicles/2765624/photos/ZiMnBHFTA4Qe70glRzBgLrMo1i5PQTWm.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6699/vehicles/2765624/photos/WBWVziIaYzauUPmiEnnE0sJsBBUelfrz.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6699/vehicles/2765624/photos/ojMN3IJwSbzsZbWrAG074RdqXYjqlSxc.jpg</url>
@@ -4201,161 +3961,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <city>Rio de Janeiro</city>
     <region>RJ</region>
     <postal_code>25665-135</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
-    <vehicle_id>2901167</vehicle_id>
-    <title>Nissan KICKS 1.6 16V FLEXSTART SL 4P XTRONIC</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Nissan%20KICKS%201.6%2016V%20FLEXSTART%20SL%204P%20XTRONIC%202018%20%28c%C3%B3d.%202901167%29.%20%5BCATALOGO-META-KEIKO-PETROPOLIS%5D</url>
-    <make>Nissan</make>
-    <model>KICKS</model>
-    <year>2018</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>76174</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>79890.00 BRL</price>
-    <exterior_color>Marrom</exterior_color>
-    <fuel_type>FLEX</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SUV</body_style>
-    <trim>1.6 16V FLEXSTART SL 4P XTRONIC</trim>
-    <custom_label_0>DISPONIVEL</custom_label_0>
-    <dealer_name>Nissan Keiko - Petrópolis</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2901167.jpg?v=f687d4aa</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/vsL2UqdG0j4hoKYQv8UME0jifhB38UU8.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/3dlcumTXqV154gxQfcDVQvNrRZGK2Vxu.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/abFyhJdIk2z3QGeu3oILmqDenSbCCcoN.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/X4PW6foyYrkL2F8fAcimZ6hwToT57rzv.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/Vt627PvfHyjLF90CBItYYbDsAOE9kkuJ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/Cmopd5Uj1uFljrzDwFVvojSyxc70QuYh.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/g8HHRbd7K2ErGGVKN0HLh82EuwgeIsqR.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/PaNsYLgis4CQaNGk5kqMJXbzFOyLJtPN.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/JtrKR90uZ5FYZPlIxVhZ2KXbUruDhfPI.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/4k74WsTgWR8eDGSbXQ6n9DgUCwSmbNBb.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/XZzMyL3rwK8rjpfQPjzo5rzO3PXAG4uj.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/JekOas7xmlZT7V4fCQnom2mKLSvRSh2u.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/nSfKcHL3lNmsu10AuCpZ5YIbVc0dCmyL.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/R7qeTlPoPJ9SUJGiJcBRT11lArVOhHXv.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">DOUTOR PAULO HERVE, 1111</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">25665-135</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>DOUTOR PAULO HERVE, 1111</street_address>
-    <city>Rio de Janeiro</city>
-    <region>RJ</region>
-    <postal_code>25665-135</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
-    <vehicle_id>2868630</vehicle_id>
-    <title>Toyota YARIS 1.5 16V FLEX XL MULTIDRIVE</title>
-    <description>Toyota YARIS 1.5 16V FLEX XL MULTIDRIVE</description>
-    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Toyota%20YARIS%201.5%2016V%20FLEX%20XL%20MULTIDRIVE%202024%20%28c%C3%B3d.%202868630%29.%20%5BCATALOGO-META-SEMINOVOS-BARRA-MANSA%5D</url>
-    <make>Toyota</make>
-    <model>YARIS</model>
-    <year>2024</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>75550</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>87890.00 BRL</price>
-    <exterior_color>Branco</exterior_color>
-    <fuel_type>FLEX</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>HATCHBACK</body_style>
-    <trim>1.5 16V FLEX XL MULTIDRIVE</trim>
-    <custom_label_0>DISPONIVEL</custom_label_0>
-    <dealer_name>Raion Seminovos - Barra Mansa</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2868630.jpg?v=850dd152</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/aUbS8GYxoiqJkRF4MAO0y9HJSdm0dags.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/jFc5vAh3H0GWxs8F60R2CJM23ZJM6IJQ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/C5jvHCWc1DBofQe2JsJIDB7v3hHXlVHj.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/X21rBtoTIfb7FxMA2BUAXHWu0fu1Hdil.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/FH37p8dvLToiq7OsRMvz4CUIegwtbzeH.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/y9TCsWxTxbCWiRpMzDKtYdLpZQElls0x.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/EvpZqxGMKxWFEzvjq526t0FlCEp3gLNr.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/2HcoHllX8TNmjMLT1y6UbPH3Y6wgk9bt.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/Yimnx2WIz3mqxJyVVYPUmmsO5nR3xBlr.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/gqf7bTTvzKZzmHH5WNvxVQ8aCr7MWv5A.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/X3IyzhOBEtyHZTO6wzqrzoCnU2Tazw2E.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">RUA ANTONIO LUIZ PIRES, 20</component>
-      <component name="city">Barra Mansa</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">27332-360</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>RUA ANTONIO LUIZ PIRES, 20</street_address>
-    <city>Barra Mansa</city>
-    <region>RJ</region>
-    <postal_code>27332-360</postal_code>
     <country>Brazil</country>
   </listing>
   <listing>
@@ -5873,85 +5478,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
-    <vehicle_id>2853023</vehicle_id>
-    <title>Fiat FASTBACK 1.0 TURBO 200 HYBRID AUDACE CVT</title>
-    <description>Somos um grupo de 13 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Certificado de Km Real, Laudo Cautelar e possibilidade de até 3 anos de Garantia (Consulte Condições). 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Fiat%20FASTBACK%201.0%20TURBO%20200%20HYBRID%20AUDACE%20CVT%202025%20%28c%C3%B3d.%202853023%29.%20%5BCATALOGO-META-KEIKO-NOVA-IGUACU%5D</url>
-    <make>Fiat</make>
-    <model>FASTBACK</model>
-    <year>2025</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>29456</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>105890.00 BRL</price>
-    <exterior_color>Branco</exterior_color>
-    <fuel_type>HYBRID</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SUV</body_style>
-    <trim>1.0 TURBO 200 HYBRID AUDACE CVT</trim>
-    <custom_label_0>VENDIDO</custom_label_0>
-    <dealer_name>Nissan Keiko - Nova Iguaçu</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2853023.jpg?v=2fb9af48</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/LbBtQn1ZNilCFXLMVPMAMiHijKe4smbi.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/UGu91wsaVj5jZoXcxgIg1QHaK7jT434t.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/c4JEsUgDaWgzKcNBQ4hfxzeAFbXyQ4zW.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/JmU2YN2k5usPaJSYhlDrnhSZF8u9oFqV.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/WY1frABsqUVAlxGbFYCkzqeDLt5eYQ9n.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/0PAX90Yn8bO9G7k03GDHcO9cbTGYjGWT.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/r2vRtNJQJ1SImLyTvxOcL192KjbzQhlk.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/NPgWjlQWARxATLu6cBC80Laujn1y2cRD.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/j6Ym3CazmsYHDrealWsEa7qSlefBp9S4.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/6gMyft1ht6nnZ0jIAhfM4DRoFQs2HaA0.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/9HOKEeiRaO6SQZ9ulXcAc4Syknz1Schl.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6594/vehicles/2853023/photos/jI3w0Gzdh8cX3ka4iQBAGe4s9QJY9Zqo.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">GOVERNADOR ROBERTO SILVEIRA, 217</component>
-      <component name="city">Nova Iguaçu</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">26210-210</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>GOVERNADOR ROBERTO SILVEIRA, 217</street_address>
-    <city>Nova Iguaçu</city>
-    <region>RJ</region>
-    <postal_code>26210-210</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
     <vehicle_id>2860872</vehicle_id>
     <title>Mitsubishi TRITON 2.4 BITURBO DIESEL CD HPE-S 4X4 AUTOMÁTICO</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -6823,91 +6349,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
-    <vehicle_id>2872404</vehicle_id>
-    <title>Honda HR-V 1.8 16V FLEX EXL 4P AUTOMÁTICO</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Honda%20HR-V%201.8%2016V%20FLEX%20EXL%204P%20AUTOM%C3%81TICO%202021%20%28c%C3%B3d.%202872404%29.%20%5BCATALOGO-META-KEIKO-DUQUE-DE-CAXIAS%5D</url>
-    <make>Honda</make>
-    <model>HR-V</model>
-    <year>2021</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>58625</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>103890.00 BRL</price>
-    <exterior_color>Azul</exterior_color>
-    <fuel_type>FLEX</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SUV</body_style>
-    <trim>1.8 16V FLEX EXL 4P AUTOMÁTICO</trim>
-    <custom_label_0>VENDIDO</custom_label_0>
-    <dealer_name>Nissan Keiko - Duque de Caxias</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2872404.jpg?v=1a2cbfb3</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/Z5MVqNLqOVLWWJUfSiVRxKKmknPsgPiG.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/arufEcUylZl1mIWVXxelCS3vgC8m0bvO.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/uLcrOUx45TNw9zUmlJxDzBRoVvAMZ8T0.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/BSoPM12AChVHmbSoaqkoYSLsfNBu83Bh.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/ovsElwAFyyNqy92vBO8BJXG4K77f3NcF.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/cXOEERTSfyz4k1lyfLfDr488LXePD0jN.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/4A0KZS69FkP7QxOc15g8MBTLuiOqQKX3.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/N1ANZetQYbM3YbzBm5D6JzuZhxo6y1Rx.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/0GGxlWizDkfCUlV14ZE7LgDiHx9GMUep.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/yLbwbNaZLa1vXYdvHEmNi4MJ7V3nHdJd.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/G7qJssQxOVSReCfa7aD5gLy0xn7CRBBT.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/PFkGoGlzN8uMaamrejmdHn6JwskAPq9H.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/S7r4rNI8diWCk0hrfqyjzUT4xfOeWcQc.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2872404/photos/Z4zc1PaHxvOA7qy0IBygBYJPpGkQPNyn.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">WASHINGTON LUIZ, 1375</component>
-      <component name="city">Duque de Caxias</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">25085-008</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>WASHINGTON LUIZ, 1375</street_address>
-    <city>Duque de Caxias</city>
-    <region>RJ</region>
-    <postal_code>25085-008</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
     <vehicle_id>2872406</vehicle_id>
     <title>Mitsubishi ASX 2.0 MIVEC FLEX HPE CVT</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -6990,100 +6431,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <city>Duque de Caxias</city>
     <region>RJ</region>
     <postal_code>25085-008</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
-    <vehicle_id>2860016</vehicle_id>
-    <title>Nissan KICKS 1.6 16V FLEXSTART ADVANCE XTRONIC</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Nissan%20KICKS%201.6%2016V%20FLEXSTART%20ADVANCE%20XTRONIC%202024%20%28c%C3%B3d.%202860016%29.%20%5BCATALOGO-META-KEIKO-CAMPO-GRANDE%5D</url>
-    <make>Nissan</make>
-    <model>KICKS</model>
-    <year>2024</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>36506</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>97890.00 BRL</price>
-    <exterior_color>Cinza</exterior_color>
-    <fuel_type>FLEX</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SUV</body_style>
-    <trim>1.6 16V FLEXSTART ADVANCE XTRONIC</trim>
-    <custom_label_0>VENDIDO</custom_label_0>
-    <dealer_name>Nissan Keiko - Campo Grande</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2860016.jpg?v=d8c9e9cc</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/GgSE4k9zIaxxMPKvHZCnvNtD2lkw4WLX.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/kpRu7QII0OPVIqiOqpqYNQJDIXTSLJHy.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/OvhHUUTY73KVUiE2YOuyWFeBevYXTaC2.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/g7XpcQ4Lh5QDiq00p7gaQkV5WdSFwfo6.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/1KCawGKQMSFOdIQ0A0A6ZhEfcQBLfcBt.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/k3WUvyZtwv1kxHue1dn5oN5kdKbkqhz7.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/CbCUGXa0B7eVYj4TuA5SuKGDcbrpmvZp.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/5hK5g3HrnJ47zM7PQ8q3JUfiGYGHeWmZ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/IFXp7oyyFh7yZlaasCWpwgeKw1jILGJV.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/W9q7vKmQf73c9FlaOvRwEXybSTqCtzci.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/Z4HbDqEhZKjouJvwnSF6LXHnpclGORS2.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/L5NoA4ZoBGLp7JGdG5e1oakb5bO8hlGk.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/TleeMIX1HEXcC52b4Hqbg415VdfLC4f5.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/mVDFeXsBOzLLmWeDo2cnBv11o0AL7v2I.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/d9h6tTACKveaOi1aAuHus4anGvOESOUZ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/VE2iXzEFETJcTa7hD1DtJq5pbwqvpBjn.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2860016/photos/HDG0t5bKoJTaDeNNaF1na03xhdll9Cns.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">ESTRADA DO MONTEIRO, 540</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">23045-830</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>ESTRADA DO MONTEIRO, 540</street_address>
-    <city>Rio de Janeiro</city>
-    <region>RJ</region>
-    <postal_code>23045-830</postal_code>
     <country>Brazil</country>
   </listing>
   <listing>
@@ -9481,6 +8828,58 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
+    <vehicle_id>2892627</vehicle_id>
+    <title>Nissan KICKS 1.6 16V FLEXSTART ADVANCE XTRONIC</title>
+    <description>Somos um grupo de 13 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Certificado de Km Real, Laudo Cautelar e possibilidade de até 3 anos de Garantia (Consulte Condições). 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Nissan%20KICKS%201.6%2016V%20FLEXSTART%20ADVANCE%20XTRONIC%202024%20%28c%C3%B3d.%202892627%29.%20%5BCATALOGO-META-KEIKO-NOVA-IGUACU%5D</url>
+    <make>Nissan</make>
+    <model>KICKS</model>
+    <year>2024</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>16995</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>103890.00 BRL</price>
+    <exterior_color>Vermelho</exterior_color>
+    <fuel_type>FLEX</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SUV</body_style>
+    <trim>1.6 16V FLEXSTART ADVANCE XTRONIC</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Nissan Keiko - Nova Iguaçu</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2892627.jpg?v=096a857c</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2892627/photos/yEgTnl1ogvuntTiZeVoo12mnezMq7mpF.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2892627/photos/Ou0S915RrB4V7bZHzquNOS1b9zaNW7BV.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2892627/photos/DkAKVK9eyW8OGP7NDwXt7OkC7UjIQ6xx.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">GOVERNADOR ROBERTO SILVEIRA, 217</component>
+      <component name="city">Nova Iguaçu</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">26210-210</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>GOVERNADOR ROBERTO SILVEIRA, 217</street_address>
+    <city>Nova Iguaçu</city>
+    <region>RJ</region>
+    <postal_code>26210-210</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
     <vehicle_id>2894719</vehicle_id>
     <title>Nissan KICKS 1.0 TURBO FLEX ADVANCE DCT</title>
     <description>Somos um grupo de 13 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -10276,6 +9675,194 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
+    <vehicle_id>2884050</vehicle_id>
+    <title>Mitsubishi ASX 2.0 MIVEC FLEX HPE AWD CVT</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Mitsubishi%20ASX%202.0%20MIVEC%20FLEX%20HPE%20AWD%20CVT%202020%20%28c%C3%B3d.%202884050%29.%20%5BCATALOGO-META-RAION-BARRA%5D</url>
+    <make>Mitsubishi</make>
+    <model>ASX</model>
+    <year>2020</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>72093</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>95890.00 BRL</price>
+    <exterior_color>Azul</exterior_color>
+    <fuel_type>FLEX</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SUV</body_style>
+    <trim>2.0 MIVEC FLEX HPE AWD CVT</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Mitsubishi Raion - Barra</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2884050.jpg?v=571fd01b</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/dzId5IlDqWeBzkLXckzZV5ZueaPlQFaK.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/p85R5FJ8LiSaox6Nowt2S7QFFdQZdf5E.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/56dbZBA2pE4eFu6lv3SGecbvpQCVFpOi.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/qgkhq48Bf3YFWzIvoIWB9d6Dte5aIUTv.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/ZSmWK1IX2h8caky0wY1mlCuLT5yM8AQ4.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/W5csfvYGOgScMDPyce9iStZZce94U37M.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/hWQOqydSQy2AQ7vUwPG8OMu0YYRcOg7W.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/x3YANf7xf6lRF4v6qpGTTOnXQHKIFdkw.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/a2C3eZpuDR2QjdmqIG7J1erUEREm5sYY.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/Suk4IArGyW2pu0psHhbQBwA0wWYGcq8O.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/8v5A54RPW9w3ivifja5kdZUOTCkE6DRU.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/eTGhscu2O2AgSP395vIrODpYSY8q6I18.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/4koa1wMfaSHCIUgHc8EIQms2yPr7scVp.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2884050/photos/tQbTftnQzfmToiWAuUYw5Mr3EhysgxKw.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">Av das Américas, 1730</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">22640-101</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>Av das Américas, 1730</street_address>
+    <city>Rio de Janeiro</city>
+    <region>RJ</region>
+    <postal_code>22640-101</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
+    <vehicle_id>2805787</vehicle_id>
+    <title>Ford RANGER 2.2 BLACK 4X2 CD 16V DIESEL 4P AUTOMÁTICO</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Ford%20RANGER%202.2%20BLACK%204X2%20CD%2016V%20DIESEL%204P%20AUTOM%C3%81TICO%202023%20%28c%C3%B3d.%202805787%29.%20%5BCATALOGO-META-NATSU-NITEROI%5D</url>
+    <make>Ford</make>
+    <model>RANGER</model>
+    <year>2023</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>84548</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>139890.00 BRL</price>
+    <exterior_color>Preto</exterior_color>
+    <fuel_type>DIESEL</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>TRUCK</body_style>
+    <trim>2.2 BLACK 4X2 CD 16V DIESEL 4P AUTOMÁTICO</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Mitsubishi Natsu - Niterói</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2805787.jpg?v=fd1794e3</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/AiPkHt5ftAyPYlRSLEZDbh31xvhbgnpc.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/ALLXcM9USlSlPg4dFLAlJEljXvV3Vaie.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/tVJcD0DBxiNcyOMcUR274jGXlid2scpl.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/Zp9S6U16kyhgMNGjm2FJCcEJPNfSQ8uX.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/DybKD9mSm9ZszDknvvgTPM9Vsd6mPk9r.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/Npkrj1cK7mScO6JIbAuqs8IStPDEcWaE.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/PkQwjVQx6FyikylihE8a2zQ15Wqy7QS7.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/bKABgfcCxe8Ci2CcDZLdj48fjRLVEjJu.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/0BC2bLlmfPRmQ92hFjdHP6uAeMdMjtZv.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/DadPSqz2n34VsSfEOVg2HdC35Snedgfg.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/9mGvYuZWT49FIr7GFDUnQhRcWNbXALCS.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/qyy5MZsG1sLAflqIxlaAh6R0kbw8zM0l.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/FpJ5WO76QAEMhNyyw25AEYsppMZtW8iD.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/WPrgQonJ4cL17SzzvJrUBoSrelttW3Xy.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/bUMsAFARzwVuOBzFsBwJFk37ZiXJDqow.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/mCfcOyCTuyLBOL7arRxYUsXSm8MZ6ayA.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/AbLgBJkiFtDzXHFRkyUvTqC3pwHetts7.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/sxouKaBznaA8k471TTXwYkaDUp0BWA4m.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/JnywPS8QTUSsCuAR9SPuw9RwlmvbYYtR.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6625/vehicles/2805787/photos/Meqs2XN2WiYq9ygr9mXeFDzfI2zpMP87.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">FRANCISCO DA CRUZ NUNES, 4830</component>
+      <component name="city">Niterói</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">24350-310</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>FRANCISCO DA CRUZ NUNES, 4830</street_address>
+    <city>Niterói</city>
+    <region>RJ</region>
+    <postal_code>24350-310</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
     <vehicle_id>2866430</vehicle_id>
     <title>Nissan FRONTIER 2.3 16V TURBO DIESEL XE CD 4X4 AUTOMÁTICO</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -10989,6 +10576,246 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <city>Rio de Janeiro</city>
     <region>RJ</region>
     <postal_code>22790-704</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
+    <vehicle_id>2901166</vehicle_id>
+    <title>Suzuki VITARA 1.6 16V GASOLINA 4YOU AUTOMÁTICO</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Suzuki%20VITARA%201.6%2016V%20GASOLINA%204YOU%20AUTOM%C3%81TICO%202019%20%28c%C3%B3d.%202901166%29.%20%5BCATALOGO-META-RAION-BARRA%5D</url>
+    <make>Suzuki</make>
+    <model>VITARA</model>
+    <year>2019</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>45567</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>79890.00 BRL</price>
+    <exterior_color>Azul</exterior_color>
+    <fuel_type>GASOLINE</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SUV</body_style>
+    <trim>1.6 16V GASOLINA 4YOU AUTOMÁTICO</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Mitsubishi Raion - Barra</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2901166.jpg?v=56ba944d</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/MwJrOQc9u0gclcT19ATVCuOW9zMYrNrt.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/EpU91sTDIRLFbSSu9QPGQDCtU6PaShLD.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/lEYulzJ6PzcNetcVVUrvFbNZCKHJyg6M.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/iiItj7njuyfBz5RopWjzxmRdWm4SXOva.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/ZCpKQiIRQfJH8bFFgdKsoVNlKgrK3fhQ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/XIH5LhgLhqxVkT7OWXuIJj4i9raTBFdD.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/L8lgI54xpPlpBzzDycue0nh3XhC4n0Q2.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/trIItHYUB0dAMNfoTixPvjIzffjSpBJa.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/5l8mMhGPh1vvTT2DpEryI4Owy4ZjETH1.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/AS1nej4mwhdv3iZ8eXmA8m2LBsvUopIY.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/3R2qTOii6vWDbDYaVoRtzV19bzuLICIw.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/ZfCy5nOIqPeAtzGMGtpRCssHi28nprlH.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/3EWim5HLZI47gwyNCauRzWakf5ZWhjX8.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2901166/photos/fdktMV6GBg4wlnDD9qKP2XpfSmPcG0hc.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">Av das Américas, 1730</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">22640-101</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>Av das Américas, 1730</street_address>
+    <city>Rio de Janeiro</city>
+    <region>RJ</region>
+    <postal_code>22640-101</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
+    <vehicle_id>2901167</vehicle_id>
+    <title>Nissan KICKS 1.6 16V FLEXSTART SL 4P XTRONIC</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Nissan%20KICKS%201.6%2016V%20FLEXSTART%20SL%204P%20XTRONIC%202018%20%28c%C3%B3d.%202901167%29.%20%5BCATALOGO-META-KEIKO-PETROPOLIS%5D</url>
+    <make>Nissan</make>
+    <model>KICKS</model>
+    <year>2018</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>76174</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>79890.00 BRL</price>
+    <exterior_color>Marrom</exterior_color>
+    <fuel_type>FLEX</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SUV</body_style>
+    <trim>1.6 16V FLEXSTART SL 4P XTRONIC</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Nissan Keiko - Petrópolis</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2901167.jpg?v=f687d4aa</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/vsL2UqdG0j4hoKYQv8UME0jifhB38UU8.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/3dlcumTXqV154gxQfcDVQvNrRZGK2Vxu.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/abFyhJdIk2z3QGeu3oILmqDenSbCCcoN.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/X4PW6foyYrkL2F8fAcimZ6hwToT57rzv.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/Vt627PvfHyjLF90CBItYYbDsAOE9kkuJ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/Cmopd5Uj1uFljrzDwFVvojSyxc70QuYh.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/g8HHRbd7K2ErGGVKN0HLh82EuwgeIsqR.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/PaNsYLgis4CQaNGk5kqMJXbzFOyLJtPN.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/JtrKR90uZ5FYZPlIxVhZ2KXbUruDhfPI.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/4k74WsTgWR8eDGSbXQ6n9DgUCwSmbNBb.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/XZzMyL3rwK8rjpfQPjzo5rzO3PXAG4uj.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/JekOas7xmlZT7V4fCQnom2mKLSvRSh2u.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/nSfKcHL3lNmsu10AuCpZ5YIbVc0dCmyL.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6703/vehicles/2901167/photos/R7qeTlPoPJ9SUJGiJcBRT11lArVOhHXv.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">DOUTOR PAULO HERVE, 1111</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">25665-135</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>DOUTOR PAULO HERVE, 1111</street_address>
+    <city>Rio de Janeiro</city>
+    <region>RJ</region>
+    <postal_code>25665-135</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
+    <vehicle_id>2868630</vehicle_id>
+    <title>Toyota YARIS 1.5 16V FLEX XL MULTIDRIVE</title>
+    <description>Toyota YARIS 1.5 16V FLEX XL MULTIDRIVE</description>
+    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Toyota%20YARIS%201.5%2016V%20FLEX%20XL%20MULTIDRIVE%202024%20%28c%C3%B3d.%202868630%29.%20%5BCATALOGO-META-SEMINOVOS-BARRA-MANSA%5D</url>
+    <make>Toyota</make>
+    <model>YARIS</model>
+    <year>2024</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>75550</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>87890.00 BRL</price>
+    <exterior_color>Branco</exterior_color>
+    <fuel_type>FLEX</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>HATCHBACK</body_style>
+    <trim>1.5 16V FLEX XL MULTIDRIVE</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Raion Seminovos - Barra Mansa</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2868630.jpg?v=850dd152</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/aUbS8GYxoiqJkRF4MAO0y9HJSdm0dags.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/jFc5vAh3H0GWxs8F60R2CJM23ZJM6IJQ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/C5jvHCWc1DBofQe2JsJIDB7v3hHXlVHj.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/X21rBtoTIfb7FxMA2BUAXHWu0fu1Hdil.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/FH37p8dvLToiq7OsRMvz4CUIegwtbzeH.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/y9TCsWxTxbCWiRpMzDKtYdLpZQElls0x.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/EvpZqxGMKxWFEzvjq526t0FlCEp3gLNr.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/2HcoHllX8TNmjMLT1y6UbPH3Y6wgk9bt.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/Yimnx2WIz3mqxJyVVYPUmmsO5nR3xBlr.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/gqf7bTTvzKZzmHH5WNvxVQ8aCr7MWv5A.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2868630/photos/X3IyzhOBEtyHZTO6wzqrzoCnU2Tazw2E.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">RUA ANTONIO LUIZ PIRES, 20</component>
+      <component name="city">Barra Mansa</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">27332-360</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>RUA ANTONIO LUIZ PIRES, 20</street_address>
+    <city>Barra Mansa</city>
+    <region>RJ</region>
+    <postal_code>27332-360</postal_code>
     <country>Brazil</country>
   </listing>
 </listings>
