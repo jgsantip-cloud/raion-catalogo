@@ -824,7 +824,16 @@ async function carregarPainel(){
   $("painelQuando").textContent = `Prospecta · ${dd(d.getDate())}/${dd(d.getMonth()+1)} às ${dd(d.getHours())}h${dd(d.getMinutes())}`;
   const th = 'style="font-size:11px;color:var(--dim);font-weight:600;text-align:right;padding:4px 3px;white-space:nowrap"';
   const td = (v, st) => `<td style="text-align:right;padding:6px 3px;font-variant-numeric:tabular-nums;${st || ""}">${v}</td>`;
-  $("painelCorpo").innerHTML = j.eventos.map(ev => {
+  // João 07/12 (Mega Ação, 1 evento por marca): carro em cima, moto embaixo; marca no título quando o nome se repete;
+  // evento sem loja (link antigo que só redireciona) não aparece
+  const marcaDe = (id) => [10,11,16,17,23,24,25].includes(id) ? "Royal Enfield" : [12,13,14,15,28].includes(id) ? "Nissan" : [18,19,22].includes(id) ? "Mitsubishi"
+    : [27,29,30].includes(id) ? "SYM" : [31,32].includes(id) ? "CFMoto" : id === 26 ? "Zeekr" : id === 20 ? "Suzuki" : "";
+  const ORDEM = ["Mitsubishi", "Nissan", "Zeekr", "Suzuki", "Royal Enfield", "SYM", "CFMoto"];
+  const evs = j.eventos.filter(ev => ev.lojas.length).map(ev => ({ ...ev, marca: marcaDe(Number(ev.lojas[0].loja_id)) }));
+  const pos = (ev) => { const i = ORDEM.indexOf(ev.marca); return i < 0 ? 99 : i; };
+  evs.sort((a, b) => pos(a) - pos(b) || a.nome.localeCompare(b.nome));
+  evs.forEach(ev => { if (ev.marca && evs.filter(x => x.nome === ev.nome).length > 1) ev.titulo = `${ev.nome} · ${ev.marca}`; });
+  $("painelCorpo").innerHTML = evs.map(ev => {
     const t = ev.lojas.reduce((a, l) => ({ eq: a.eq + l.equipe, lig: a.lig + l.ligando, tq: a.tq + l.tentativas, h: a.h + l.ult_hora, i: a.i + l.interesses, p: a.p + l.postaram }), {eq:0, lig:0, tq:0, h:0, i:0, p:0});
     const linhas = ev.lojas.map(l => {
       const parado = l.ligando === 0, cheio = l.ligando === l.equipe;
@@ -835,7 +844,7 @@ async function carregarPainel(){
         ${td(l.interesses, l.interesses ? "color:var(--green);font-weight:700" : "color:var(--dim)")}
         ${td(l.postaram, l.postaram ? "" : "color:var(--dim)")}</tr>`;
     }).join("");
-    return `<div style="font-size:15px;font-weight:700;margin:10px 0 2px">${esc(ev.nome)}</div>
+    return `<div style="font-size:15px;font-weight:700;margin:10px 0 2px">${esc(ev.titulo || ev.nome)}</div>
       <table style="width:100%;border-collapse:collapse;font-size:14px">
         <tr><th style="font-size:11px;color:var(--dim);font-weight:600;text-align:left;padding:4px 3px">Loja</th><th ${th}>Ligando</th><th ${th}>Tentativas</th><th ${th}>Interesses</th><th ${th}>Postaram</th></tr>
         ${linhas}
