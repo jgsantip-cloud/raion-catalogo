@@ -7,103 +7,286 @@
 <meta name="description" content="As ferramentas do Grupo Raion num lugar só.">
 <meta name="robots" content="noindex">
 <style>
-  :root{--ink:#14161a;--sub:#5b6170;--line:#e6e8ec;--card:#fff;--bg:#f5f6f8;--red:#e41323}
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);
-       color:var(--ink);font-size:17px;line-height:1.4;-webkit-font-smoothing:antialiased}
-  header{background:#0b0c0e;color:#fff;padding:34px 20px 30px;text-align:center}
-  header img{height:46px;display:block;margin:0 auto 14px;filter:brightness(0) invert(1)}
-  header h1{font-size:23px;font-weight:700;letter-spacing:.01em}
-  header p{color:#a7acb6;font-size:15px;margin-top:6px}
-  main{max-width:980px;margin:0 auto;padding:22px 16px 40px}
-  h2{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--sub);
-     margin:26px 4px 10px}
-  .grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
-  a.f{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;
-      padding:16px 18px;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
-  a.f:hover{border-color:var(--red);transform:translateY(-1px)}
-  a.f b{display:block;font-size:17px;font-weight:700}
-  a.f span{display:block;color:var(--sub);font-size:14.5px;margin-top:3px}
-  a.f i{display:block;font-style:normal;color:#9aa0ab;font-size:12.5px;margin-top:8px}
-  a.f.destaque{background:#0b0c0e;border-color:#0b0c0e;color:#fff}
-  a.f.destaque span{color:#c7cbd3} a.f.destaque i{color:#8b909a}
-  a.f.destaque:hover{border-color:var(--red)}
-  footer{text-align:center;color:#9aa0ab;font-size:13px;padding:10px 16px 34px}
-  footer a{color:#9aa0ab}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f8fc;color:#141e34;font:16px "Segoe UI",system-ui,sans-serif}
+header{background:white;border-bottom:1px solid #e3e8f1}
+.wrap{width:min(1180px,92%);margin:auto}
+.bar,.brand,button,nav,h2,label{display:flex;align-items:center}
+.bar{height:76px;justify-content:space-between}
+.brand img{width:168px;margin-left:-11px}
+.brand span{border-left:1px solid #d7dce6;padding-left:20px;margin-left:12px;color:#58657b;font-size:14px}
+button,input{font:inherit;color:inherit;background:none;border:0}
+button{cursor:pointer;gap:8px;justify-content:center;font-weight:600;font-size:14px}
+svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+#favorites{border:1px solid #dce2ed;border-radius:10px;padding:10px 15px}
+#favorites[aria-pressed=true],#favorites:hover{background:#edf3ff;color:#2056ce}
+.hero{position:relative;overflow:hidden;background:linear-gradient(112deg,#111318 5%,#24242c 55%,#771621);border-radius:20px;padding:40px 44px;margin:28px 0 16px;color:white;isolation:isolate}
+.hero>svg{position:absolute;right:-2%;top:50%;transform:translateY(-50%);width:56%;height:auto;z-index:-1}
+h1{font-size:clamp(30px,3.4vw,46px);line-height:1.13;margin:0 0 24px;letter-spacing:-.045em;font-weight:650}
+label{background:white;color:#64738b;border-radius:12px;height:52px;width:46%;padding:0 16px;gap:12px}
+input{min-width:0;flex:1;outline:0;height:100%;color:#162242}
+input::placeholder{color:#66768e}
+label:focus-within{box-shadow:0 0 0 3px #81baff}
+kbd{border:1px solid #dbe1ec;padding:3px 8px;border-radius:6px}
+nav{gap:30px;overflow:auto;border-bottom:1px solid #dce2ee;scrollbar-width:none}
+nav button{color:#58667e;padding:16px 2px;white-space:nowrap;border-bottom:3px solid transparent}
+nav button[aria-pressed=true],nav button:hover{color:#c9192e;border-color:currentColor}
+h2{font-size:21px;letter-spacing:-.03em;gap:10px;margin:28px 0 15px}
+small{font-size:12px;color:#56657c;background:#e8edf5;padding:3px 8px;border-radius:20px}
+.grade{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+article{position:relative;isolation:isolate}
+a{color:inherit}
+article a{display:block;position:relative;overflow:hidden;height:100%;min-height:166px;padding:18px 16px 54px 20px;text-decoration:none;border-radius:19px;background:linear-gradient(125deg,#fff9,transparent),color-mix(in srgb,var(--c) 15%,white);border:1px solid color-mix(in srgb,var(--c) 18%,white);transition:transform .2s,box-shadow .2s}
+article a:hover{transform:translateY(-3px);box-shadow:0 10px 20px #16244213}
+article a:after{content:"↗";position:absolute;bottom:16px;left:20px;background:#fffc;border-radius:50%;width:31px;text-align:center;line-height:31px;color:var(--c);font-size:20px}
+article img{position:absolute;right:16px;bottom:16px;width:72px;height:auto;border-radius:23%;box-shadow:0 5px 10px #13182024;transition:transform .2s}
+article a:hover img{transform:scale(1.06)}
+article button{position:absolute;top:7px;right:5px;width:44px;height:44px;color:#5a6478}
+article button[aria-pressed=true] svg{fill:#ffce47;stroke:#ad7100}
+b{display:block;font-size:19px;letter-spacing:-.035em;padding-right:28px;line-height:1.23;margin-bottom:8px}
+article span{display:block;font-size:14px;line-height:1.4;color:#42516a;width:66%}
+footer{text-align:center;padding:46px 0;color:#65748b;font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:1150px){.grade{grid-template-columns:repeat(2,1fr)}article a{min-height:155px}.hero{padding:32px}nav{gap:20px}}
+@media(max-width:760px){.brand span,kbd{display:none}.hero{padding:24px}.hero>svg{opacity:.6;right:-13%}label{width:65%}article img{width:60px}nav{gap:0 17px;flex-wrap:wrap}nav button{font-size:13px;padding:10px 0}}
+@media(max-width:580px){
+.bar{height:64px}.brand img{width:136px;margin-left:-8px}#favorites{padding:8px 11px;font-size:13px}
+.hero{margin:16px 0 6px;padding:22px 18px 18px;border-radius:16px}.hero>svg{width:74%;right:-23%;top:31%;opacity:.85}
+h1{font-size:26px;max-width:155px;margin-bottom:18px}label{width:100%;height:46px}
+.grade{gap:10px}h2{font-size:19px;margin:21px 0 12px}
+article a{padding:14px 10px 78px 12px;border-radius:16px;min-height:175px}
+article img{width:56px;bottom:12px;right:12px}
+b{margin-bottom:5px;font-size:16px;overflow-wrap:anywhere}article span{font-size:12px;width:100%}article button{right:-1px;top:2px}
+article a:after{left:12px;bottom:12px}
+}
 </style>
 </head>
 <body>
-<header>
-  <img src="logo-grupo-raion.png" alt="Grupo Raion">
-  <h1>Ferramentas do Grupo Raion</h1>
-  <p>Tudo o que a equipe usa, num lugar só.</p>
-</header>
-<main>
-
-  <h2>No dia a dia da loja</h2>
-  <div class="grade">
-    <a class="f destaque" href="https://catalogo.raion.app.br/">
-      <b>Catálogo do Vendedor</b>
-      <span>Estoque de seminovos com a arte pronta para mandar ao cliente</span>
-      <i>catalogo.raion.app.br</i></a>
-    <a class="f" href="https://leads.raion.app.br/">
-      <b>Leads</b><span>Os leads de cada vendedor, com a conversa do cliente</span>
-      <i>leads.raion.app.br</i></a>
-    <a class="f" href="https://agenda.raion.app.br/">
-      <b>Agenda</b><span>Agenda Raion</span><i>agenda.raion.app.br</i></a>
-    <a class="f" href="consulta">
-      <b>Consulta de veículo</b><span>A ficha do carro pelo código que chega no WhatsApp</span>
-      <i>raion.app.br/consulta</i></a>
-  </div>
-
-  <h2>Atendimento</h2>
-  <div class="grade">
-    <a class="f" href="https://zap.raion.app.br/">
-      <b>Zap</b><span>O WhatsApp do Syonet</span><i>zap.raion.app.br</i></a>
-    <a class="f" href="https://bdc.raion.app.br/">
-      <b>BDC Motos</b><span>Central de atendimento de motos</span><i>bdc.raion.app.br</i></a>
-    <a class="f" href="https://pesquisa.raion.app.br/">
-      <b>Pesquisa</b><span>Pesquisa de satisfação sem depender do Syonet</span>
-      <i>pesquisa.raion.app.br</i></a>
-    <a class="f" href="https://ipsos.raion.app.br/">
-      <b>Ipsos</b><span>Clientes que não responderam à pesquisa</span><i>ipsos.raion.app.br</i></a>
-    <a class="f" href="https://comunicados.raion.app.br/">
-      <b>Comunicados</b><span>Avisos para a equipe</span><i>comunicados.raion.app.br</i></a>
-  </div>
-
-  <h2>Campanhas</h2>
-  <div class="grade">
-    <a class="f" href="prospecta">
-      <b>Prospecta</b><span>Convidar clientes para o evento da loja pelo WhatsApp</span><i>raion.app.br/prospecta</i></a>
-    <a class="f" href="recupera">
-      <b>Recupera</b><span>Revisões de oficina que dá para trazer de volta</span><i>raion.app.br/recupera</i></a>
-    <a class="f" href="https://planner.raion.app.br/">
-      <b>Planner</b><span>Postagens de DFM e BAIC para aprovar</span><i>planner.raion.app.br</i></a>
-  </div>
-
-  <h2>Gestão</h2>
-  <div class="grade">
-    <a class="f" href="https://portal.raion.app.br/">
-      <b>Relatórios</b><span>O portal de relatórios do grupo</span><i>portal.raion.app.br</i></a>
-    <a class="f" href="https://fluxo.raion.app.br/">
-      <b>Fluxo ao vivo</b><span>Movimento das lojas em tempo real nos eventos</span>
-      <i>fluxo.raion.app.br</i></a>
-    <a class="f" href="https://bancada.raion.app.br/">
-      <b>Bancada da Ride</b><span>Testes do assistente de oficina</span><i>bancada.raion.app.br</i></a>
-  </div>
-
-  <h2>Para o cliente</h2>
-  <div class="grade">
-    <a class="f" href="https://ride.raion.app.br/">
-      <b>Raion Ride</b><span>Agendamento de revisão de moto</span><i>ride.raion.app.br</i></a>
-    <a class="f" href="https://mitsubishi.raion.app.br/">
-      <b>Mitsubishi Barra e Recreio</b><span>Página das lojas Raion Mitsubishi</span>
-      <i>mitsubishi.raion.app.br</i></a>
-    <a class="f" href="https://consorcio.raion.app.br/">
-      <b>Consórcio de moto</b><span>Consórcio de moto do Grupo Raion</span><i>consorcio.raion.app.br</i></a>
-  </div>
-
+<header><div class="bar wrap">
+<div class="brand"><img src="logo-grupo-raion.png" alt="Grupo Raion"><span>Portal interno</span></div>
+<button id="favorites"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg>Favoritos</button>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<svg aria-hidden="true" viewBox="0 0 700 260" style="stroke:#ffbdba;stroke-width:1.45">
+<defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" opacity=".14"/></pattern>
+<g id="wheel"><ellipse rx="43" ry="46" fill="#231f29"/><ellipse rx="35" ry="38"/><ellipse rx="30" ry="33"/><circle r="7"/>
+<path transform="rotate(0)" d="M-3 -7L-8 -30L1 -12L4 -7"/><path transform="rotate(36)" d="M-3 -7L-8 -30L1 -12L4 -7"/><path transform="rotate(72)" d="M-3 -7L-8 -30L1 -12L4 -7"/><path transform="rotate(108)" d="M-3 -7L-8 -30L1 -12L4 -7"/><path transform="rotate(144)" d="M-3 -7L-8 -30L1 -12L4 -7"/><path transform="rotate(180)" d="M-3 -7L-8 -30L1 -12L4 -7"/><path transform="rotate(216)" d="M-3 -7L-8 -30L1 -12L4 -7"/><path transform="rotate(252)" d="M-3 -7L-8 -30L1 -12L4 -7"/><path transform="rotate(288)" d="M-3 -7L-8 -30L1 -12L4 -7"/><path transform="rotate(324)" d="M-3 -7L-8 -30L1 -12L4 -7"/></g>
+</defs>
+<path fill="url(#grid)" stroke="none" d="M50 0H700V260H50z"/>
+<path opacity=".48" d="M22 216H700M96 46H650M242 8V255M551 8V255M65 170H700M186 68H654M100 20V240M630 20V240" stroke-dasharray="8 5"/>
+<path opacity=".5" d="M30 192H166M59 200H420M94 216H670M404 50H688M590 88H700M620 108H680M70 145H315M234 46h16m293 0h16"/>
+<path fill="#cc2032" d="M100 194L107 178Q101 167 121 148Q132 128 258 109L345 63Q378 45 465 58Q490 60 554 96L624 105L612 117Q635 137 630 170L619 185L598 192C612 95 493 102 502 193L292 201C312 89 173 103 194 204L104 200Z"/>
+<path fill="#2a2331" d="M278 108L355 67Q390 57 449 64Q476 68 527 98L396 104Z"/>
+<path d="M356 67L331 106L382 62L345 106M441 64L453 101H443L433 64M121 148L223 136L257 112M130 140L206 123L262 114L319 111M107 178L175 172L162 193L110 190ZM108 196L191 199M300 145L505 122L582 112L620 110M293 188L472 171L497 152L485 185L296 197M338 112Q321 152 341 183M467 104Q480 131 459 171M421 119L438 118M593 128L620 125L610 138H600M603 171L629 161M193 169C193 118 277 93 297 164M499 163C504 99 592 97 600 162"/>
+<path fill="#fff" d="M120 152L193 143L170 157L114 161ZM331 108Q310 94 355 95L361 106Z"/>
+<use href="#wheel" x="242" y="170"/><use href="#wheel" x="551" y="170"/>
+<path opacity=".56" d="M242 223V244M551 223V244M242 234H551M250 229L242 234L250 239M543 229L551 234L543 239M72 46V216M65 54L72 46L79 54M65 208L72 216L79 208"/>
+</svg>
+<h1>Central de ferramentas</h1>
+<label><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 3a7 7 0 1 0 .01 0M15 15L21 21"/></svg><input type="search" aria-label="Buscar ferramenta" placeholder="Buscar ferramenta…"><kbd>/</kbd></label>
+</div>
+<nav aria-label="Categorias"><button>Todas</button>
+<button>Dia a dia da loja</button>
+<button>Atendimento</button>
+<button>Campanhas</button>
+<button>Gestão</button></nav>
+<section>
+<h2>Dia a dia da loja <small>4</small></h2>
+<div class="grade">
+<article style="--c:#2360de">
+  <a href="https://catalogo.raion.app.br/">
+    <img src="icones/catalogo-180.png" width="72" height="72" alt="">
+    <b>Catálogo do Vendedor</b>
+    <span>Seminovos e artes para o cliente</span>
+  </a>
+  <button aria-label="Favoritar Catálogo do Vendedor"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#7540cf">
+  <a href="https://leads.raion.app.br/">
+    <img src="icones/leads-180.png" width="72" height="72" alt="">
+    <b>Leads</b>
+    <span>Conversas e leads por vendedor</span>
+  </a>
+  <button aria-label="Favoritar Leads"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#008675">
+  <a href="https://agenda.raion.app.br/">
+    <img src="icones/agenda-180.png" width="72" height="72" alt="">
+    <b>Agenda</b>
+    <span>Agenda da equipe</span>
+  </a>
+  <button aria-label="Favoritar Agenda"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#475978">
+  <a href="https://pecas.raion.app.br/">
+    <img src="icones/pecas-180.png" width="72" height="72" alt="">
+    <b>Peças</b>
+    <span>Atendimento de peças</span>
+  </a>
+  <button aria-label="Favoritar Peças"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+</div>
+</section>
+<section>
+<h2>Atendimento <small>4</small></h2>
+<div class="grade">
+<article style="--c:#00985a">
+  <a href="https://vendas.raion.app.br/">
+    <img src="icones/vendas-180.png" width="72" height="72" alt="">
+    <b>Vendas</b>
+    <span>WhatsApp pós-BDC</span>
+  </a>
+  <button aria-label="Favoritar Vendas"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#2655c8">
+  <a href="https://bdc.raion.app.br/">
+    <img src="icones/bdc-180.png" width="72" height="72" alt="">
+    <b>BDC Motos</b>
+    <span>Central de atendimento de motos</span>
+  </a>
+  <button aria-label="Favoritar BDC Motos"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#cb6013">
+  <a href="https://pesquisa.raion.app.br/">
+    <img src="icones/pesquisa-180.png" width="72" height="72" alt="">
+    <b>Pesquisa</b>
+    <span>Satisfação dos clientes</span>
+  </a>
+  <button aria-label="Favoritar Pesquisa"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#bd3777">
+  <a href="https://ipsos.raion.app.br/">
+    <img src="icones/ipsos-180.png" width="72" height="72" alt="">
+    <b>Ipsos</b>
+    <span>Clientes sem resposta à pesquisa</span>
+  </a>
+  <button aria-label="Favoritar Ipsos"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+</div>
+</section>
+<section>
+<h2>Campanhas <small>4</small></h2>
+<div class="grade">
+<article style="--c:#167e79">
+  <a href="https://zap.raion.app.br/">
+    <img src="icones/zap-180.png" width="72" height="72" alt="">
+    <b>Zap</b>
+    <span>Análise do WhatsApp das campanhas</span>
+  </a>
+  <button aria-label="Favoritar Zap"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#147dbe">
+  <a href="prospecta">
+    <img src="icones/prospecta-180.png" width="72" height="72" alt="">
+    <b>Prospecta</b>
+    <span>Convites pelo WhatsApp</span>
+  </a>
+  <button aria-label="Favoritar Prospecta"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#008878">
+  <a href="recupera">
+    <img src="icones/recupera-180.png" width="72" height="72" alt="">
+    <b>Recupera</b>
+    <span>Retorno para revisão na oficina</span>
+  </a>
+  <button aria-label="Favoritar Recupera"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#7344cc">
+  <a href="https://planner.raion.app.br/">
+    <img src="icones/planner-180.png" width="72" height="72" alt="">
+    <b>Planner</b>
+    <span>Aprovação de posts DFM e BAIC</span>
+  </a>
+  <button aria-label="Favoritar Planner"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+</div>
+</section>
+<section>
+<h2>Gestão <small>4</small></h2>
+<div class="grade">
+<article style="--c:#c33843">
+  <a href="https://pmp.raion.app.br/">
+    <img src="icones/pmp-180.png" width="72" height="72" alt="">
+    <b>PMP</b>
+    <span>Mapa de calor e planos de ação</span>
+  </a>
+  <button aria-label="Favoritar PMP"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#4658c7">
+  <a href="https://escala.raion.app.br/">
+    <img src="icones/escala-180.png" width="72" height="72" alt="">
+    <b>Escala</b>
+    <span>Folgas por loja</span>
+  </a>
+  <button aria-label="Favoritar Escala"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#087c97">
+  <a href="https://portal.raion.app.br/">
+    <img src="icones/portal-180.png" width="72" height="72" alt="">
+    <b>Relatórios</b>
+    <span>Indicadores do grupo</span>
+  </a>
+  <button aria-label="Favoritar Relatórios"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+<article style="--c:#a644aa">
+  <a href="https://fluxo.raion.app.br/">
+    <img src="icones/fluxo-180.png" width="72" height="72" alt="">
+    <b>Fluxo ao vivo</b>
+    <span>Movimento nas lojas em eventos</span>
+  </a>
+  <button aria-label="Favoritar Fluxo ao vivo"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3L15 9L22 10L17 15L18 22L12 18.5L6 22L7 15L2 10L9 9Z"/></svg></button>
+</article>
+</div>
+</section>
+<p id="empty" role="status"></p>
 </main>
 <footer>Grupo Raion · <a href="privacidade">Política de privacidade</a></footer>
+<script>
+const search=document.querySelector('input'), favorites=document.querySelector('#favorites');
+const tabs=[...document.querySelectorAll('nav button')];
+const cards=[...document.querySelectorAll('article')];
+const key='raion.favoritos.v1';
+let saved=new Set(),active=0,onlySaved=false;
+try{saved=new Set(JSON.parse(localStorage.getItem(key)))}catch{}
+saved=new Set(cards.map(card=>card.querySelector('a').getAttribute('href')).filter(id=>saved.has(id)));
+const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function idForSearch(link){return link.hostname.split('.')[0]}
+function render(){
+  favorites.setAttribute('aria-pressed',onlySaved);
+  tabs.forEach((tab,i)=>tab.setAttribute('aria-pressed',i===active));
+  const words=normalize(search.value.trim()).split(/\s+/);
+  let total=0;
+  document.querySelectorAll('section').forEach((group,i)=>{
+    let count=0;
+    for(const card of group.querySelectorAll('article')){
+      const link=card.querySelector('a'), star=card.querySelector('button');
+      const marked=saved.has(link.getAttribute('href'));
+      star.setAttribute('aria-pressed',marked);
+      const content=normalize([link.querySelector('b').textContent,link.querySelector('span').textContent,idForSearch(link),tabs[i+1].textContent].join(' '));
+      card.hidden=(active!==0&&active!==i+1)||(onlySaved&&!marked)||!words.every(w=>content.includes(w));
+      if(!card.hidden)count++;
+    }
+    group.hidden=!count;
+    group.querySelector('small').textContent=count;
+    total+=count;
+  });
+  document.querySelector('#empty').textContent=total?'':onlySaved&&!saved.size?'Clique em Favoritos para voltar e marque a estrela das ferramentas que mais usa.':'Nenhuma ferramenta encontrada. Tente outro termo ou categoria.';
+}
+cards.forEach(card=>card.querySelector('button').onclick=()=>{
+  const id=card.querySelector('a').getAttribute('href');
+  if(saved.has(id))saved.delete(id);else saved.add(id);
+  try{localStorage.setItem(key,JSON.stringify([...saved]))}catch{}
+  render();
+});
+tabs.forEach((tab,i)=>tab.onclick=()=>{active=i;onlySaved=false;render()});
+favorites.onclick=()=>{active=0;onlySaved=!onlySaved;search.value='';render()};
+search.oninput=render;
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&e.target!==search&&!e.ctrlKey&&!e.metaKey){e.preventDefault();search.focus()}
+});
+render();
+</script>
 </body>
 </html>
