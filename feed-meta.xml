@@ -2574,7 +2574,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
       <value>75903</value>
     </mileage>
     <state_of_vehicle>USED</state_of_vehicle>
-    <price>134890.00 BRL</price>
+    <price>129890.00 BRL</price>
     <exterior_color>Prata</exterior_color>
     <fuel_type>FLEX</fuel_type>
     <transmission>AUTOMATIC</transmission>
@@ -2583,7 +2583,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <custom_label_0>DISPONIVEL</custom_label_0>
     <dealer_name>Mitsubishi Raion - Barra</dealer_name>
     <image>
-      <url>https://raion.app.br/faixas/2892629.jpg?v=8c4a7e78</url>
+      <url>https://raion.app.br/faixas/2892629.jpg?v=f606b4a1</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6698/vehicles/2892629/photos/f6zwPt75x5d9ASDcgrP7RMz9sVsNbpMM.jpg</url>
@@ -2632,97 +2632,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     </image>
     <image>
       <url>https://s3.agsistema.net/6698/vehicles/2892629/photos/rmr6l9f8kEQKn3pdZln7aSMIXXKACH1y.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">Av das Américas, 1730</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">22640-101</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>Av das Américas, 1730</street_address>
-    <city>Rio de Janeiro</city>
-    <region>RJ</region>
-    <postal_code>22640-101</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
-    <vehicle_id>2910789</vehicle_id>
-    <title>Mitsubishi ECLIPSE CROSS 1.5 MIVEC TURBO GASOLINA HPE-S CVT</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Mitsubishi%20ECLIPSE%20CROSS%201.5%20MIVEC%20TURBO%20GASOLINA%20HPE-S%20CVT%202023%20%28c%C3%B3d.%202910789%29.%20%5BCATALOGO-META-RAION-BARRA%5D</url>
-    <make>Mitsubishi</make>
-    <model>ECLIPSE CROSS</model>
-    <year>2023</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>39773</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>127890.00 BRL</price>
-    <exterior_color>Cinza</exterior_color>
-    <fuel_type>GASOLINE</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SUV</body_style>
-    <trim>1.5 MIVEC TURBO GASOLINA HPE-S CVT</trim>
-    <custom_label_0>DISPONIVEL</custom_label_0>
-    <dealer_name>Mitsubishi Raion - Barra</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2910789.jpg?v=f7dd82b0</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/eaol1ubqVLYqfVo6YN8XokIhBKcMF6nM.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/jV2VzXowKovBck7bggj4UsDFCQVfsY3Y.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/tm7s4BnNTIVhHOx3zHguCpreGdfUMFHL.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/JfDs0mMLj1mp2tAFyE3AKNxFSwELRGXg.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/s34GKPEuKBJ6qdQCzRYoyTkfJYBg7qDN.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/aWFkitsIQcpEuShPcaQzEgQJHWmnH93w.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/6CyeOhRB2AvOyJMGXPOYO0F4fvxruU8T.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/UoiXsAnLIHz9GxAU043dJBLIW3QYRPT6.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/opvgmXX2BvNmvzwmPoMGtUvE93Z905b0.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/WJXYLPyhWxJ9lQZd28mTDPDCEyoped6b.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/ayZgecfh6N09VjQtCxlsvDBUIN0iFxWc.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/dlvK1Phx57C186V6M5Hg0OA2Z6boQPQh.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/4FvIeZJrBhzEP0VIk3RaPVAb5fu9yLsD.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/V8vAbagYzdi0jx7HT78mwEWfZ9UJDd3x.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/07HQqPSJK1GqQsWKeAdJidoOZTLJDusQ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/DFIolm6bqc6HpDEMbHxeEh1fKvF0mMVQ.jpg</url>
     </image>
     <address format="simple">
       <component name="addr1">Av das Américas, 1730</component>
@@ -2844,7 +2753,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
       <value>60058</value>
     </mileage>
     <state_of_vehicle>USED</state_of_vehicle>
-    <price>106890.00 BRL</price>
+    <price>103890.00 BRL</price>
     <exterior_color>Cinza</exterior_color>
     <fuel_type>GASOLINE</fuel_type>
     <transmission>AUTOMATIC</transmission>
@@ -2853,7 +2762,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <custom_label_0>DISPONIVEL</custom_label_0>
     <dealer_name>Mitsubishi Raion - Barra</dealer_name>
     <image>
-      <url>https://raion.app.br/faixas/2926631.jpg?v=ef575d54</url>
+      <url>https://raion.app.br/faixas/2926631.jpg?v=d661538f</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/bWpb1ker6dN0LQB1MLvX3KLmkR4MPbak.jpg</url>
@@ -9543,6 +9452,97 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     </image>
     <image>
       <url>https://s3.agsistema.net/6698/vehicles/2921485/photos/xcSfD5WdBFmXEnp2mKz3cgLtQNTMvchN.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">Av das Américas, 1730</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">22640-101</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>Av das Américas, 1730</street_address>
+    <city>Rio de Janeiro</city>
+    <region>RJ</region>
+    <postal_code>22640-101</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
+    <vehicle_id>2910789</vehicle_id>
+    <title>Mitsubishi ECLIPSE CROSS 1.5 MIVEC TURBO GASOLINA HPE-S CVT</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Mitsubishi%20ECLIPSE%20CROSS%201.5%20MIVEC%20TURBO%20GASOLINA%20HPE-S%20CVT%202023%20%28c%C3%B3d.%202910789%29.%20%5BCATALOGO-META-RAION-BARRA%5D</url>
+    <make>Mitsubishi</make>
+    <model>ECLIPSE CROSS</model>
+    <year>2023</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>39773</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>127890.00 BRL</price>
+    <exterior_color>Cinza</exterior_color>
+    <fuel_type>GASOLINE</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SUV</body_style>
+    <trim>1.5 MIVEC TURBO GASOLINA HPE-S CVT</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Mitsubishi Raion - Barra</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2910789.jpg?v=f7dd82b0</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/eaol1ubqVLYqfVo6YN8XokIhBKcMF6nM.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/jV2VzXowKovBck7bggj4UsDFCQVfsY3Y.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/tm7s4BnNTIVhHOx3zHguCpreGdfUMFHL.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/JfDs0mMLj1mp2tAFyE3AKNxFSwELRGXg.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/s34GKPEuKBJ6qdQCzRYoyTkfJYBg7qDN.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/aWFkitsIQcpEuShPcaQzEgQJHWmnH93w.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/6CyeOhRB2AvOyJMGXPOYO0F4fvxruU8T.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/UoiXsAnLIHz9GxAU043dJBLIW3QYRPT6.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/opvgmXX2BvNmvzwmPoMGtUvE93Z905b0.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/WJXYLPyhWxJ9lQZd28mTDPDCEyoped6b.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/ayZgecfh6N09VjQtCxlsvDBUIN0iFxWc.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/dlvK1Phx57C186V6M5Hg0OA2Z6boQPQh.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/4FvIeZJrBhzEP0VIk3RaPVAb5fu9yLsD.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/V8vAbagYzdi0jx7HT78mwEWfZ9UJDd3x.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/07HQqPSJK1GqQsWKeAdJidoOZTLJDusQ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2910789/photos/DFIolm6bqc6HpDEMbHxeEh1fKvF0mMVQ.jpg</url>
     </image>
     <address format="simple">
       <component name="addr1">Av das Américas, 1730</component>
