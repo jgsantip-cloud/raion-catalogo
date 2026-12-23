@@ -306,6 +306,82 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
+    <vehicle_id>2949193</vehicle_id>
+    <title>Nissan VERSA 1.6 16V FLEX ADVANCE XTRONIC</title>
+    <description>Somos um grupo de 13 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Certificado de Km Real, Laudo Cautelar e possibilidade de até 3 anos de Garantia (Consulte Condições). 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Nissan%20VERSA%201.6%2016V%20FLEX%20ADVANCE%20XTRONIC%202024%20%28c%C3%B3d.%202949193%29.%20%5BCATALOGO-META-KEIKO-NOVA-IGUACU%5D</url>
+    <make>Nissan</make>
+    <model>VERSA</model>
+    <year>2024</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>40000</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>93890.00 BRL</price>
+    <exterior_color>Prata</exterior_color>
+    <fuel_type>FLEX</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SEDAN</body_style>
+    <trim>1.6 16V FLEX ADVANCE XTRONIC</trim>
+    <custom_label_0>DISPONIVEL</custom_label_0>
+    <dealer_name>Nissan Keiko - Nova Iguaçu</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2949193.jpg?v=61bf7607</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2949193/photos/d9BAjNUtz5hp2aKKxeZsEPKiUfGVHYsYT5Tb.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2949193/photos/SSQv62HazCBQMCrdV26zBY0hLjSLhGxnpb5f.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2949193/photos/3YO3YuBLstyKLVTEHOIWcDQ4zgL9m5pKkxam.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2949193/photos/ia4cJBZWLMsWqk2HQsIUhKZbTnGXJuERSI4O.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2949193/photos/PqM4fEZcgZQMgx7OZ5hKJL60ulAmnkOdYYmt.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2949193/photos/xWUORRKDIZjUTcezHiGZ5qAF2YCyMiEYIps5.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2949193/photos/795fS3RGz0mBZCrQyxHxtMk7AZAcKCvggqDG.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2949193/photos/3BvSm6xoEW6bpimH3oTKToMNZZJbbi78XnKp.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2949193/photos/cFvkc23i6KeRCHzBpF6JeOy2dhXF8qVzvzkr.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2949193/photos/UMmU0rrZsoD7Q2BeS7Ah2XbZrI51Y4NG3gv8.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6594/vehicles/2949193/photos/1nyxQaPk1eCrLfSdqyduqhrwZdQt5DvCO8UT.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">GOVERNADOR ROBERTO SILVEIRA, 217</component>
+      <component name="city">Nova Iguaçu</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">26210-210</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>GOVERNADOR ROBERTO SILVEIRA, 217</street_address>
+    <city>Nova Iguaçu</city>
+    <region>RJ</region>
+    <postal_code>26210-210</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
     <vehicle_id>2782048</vehicle_id>
     <title>Nissan KICKS 1.0 TURBO FLEX PLATINUM DCT</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -837,6 +913,100 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     </image>
     <image>
       <url>https://s3.agsistema.net/6596/vehicles/2782049/photos/WC1x77puJTUrovT1GXJZP6gWyPIoSHqj.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">ESTRADA DO MONTEIRO, 540</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">23045-830</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>ESTRADA DO MONTEIRO, 540</street_address>
+    <city>Rio de Janeiro</city>
+    <region>RJ</region>
+    <postal_code>23045-830</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
+    <vehicle_id>2881812</vehicle_id>
+    <title>Volkswagen VIRTUS 1.0 170 TSI AUTOMÁTICO</title>
+    <description>Somos um grupo de 14 concessionárias , Raion , que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos de altíssima procedência , possuem Vistoria Cautelar , revisados e com garantia. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Volkswagen%20VIRTUS%201.0%20170%20TSI%20AUTOM%C3%81TICO%202025%20%28c%C3%B3d.%202881812%29.%20%5BCATALOGO-META-KEIKO-CAMPO-GRANDE%5D</url>
+    <make>Volkswagen</make>
+    <model>VIRTUS</model>
+    <year>2025</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>20137</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>89890.00 BRL</price>
+    <exterior_color>Preto</exterior_color>
+    <fuel_type>FLEX</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SEDAN</body_style>
+    <trim>1.0 170 TSI AUTOMÁTICO</trim>
+    <custom_label_0>DISPONIVEL</custom_label_0>
+    <dealer_name>Nissan Keiko - Campo Grande</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2881812.jpg?v=e53959bb</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/qvUgHI9kyjQ7RwHuKHnwW2NWRlMUqS8hvtRz.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/1habMbeXvjdyrL1o8FXw8mWooCHrQMwKw7NE.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/P5nXXg7cWKUp3ysarJwZl3qCBs7AsTPntqJJ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/6R2hkjxbklWlmt4wFtFVAPVpF99K2tVLVpEe.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/F7ibNjpHbdn12XDWXb0S9IOuG50UB99UTrlZ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/Wo0W9U0lRmcEtZD9t75KKh7pltgR6SWfoqvc.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/pWcVmJyx3uJGeVFxZpqfJMLZV8L5Ikleq25h.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/1re27sxTcESboeCHwMjMa8309W1r6IDCB56X.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/9vz1GYV4sLA8GRRQibcXSvi23wDaQ4hIlwd0.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/oNRJ4DfkEq4MS0yQEg6MHLeaxrkKujZpnYIP.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/iqli4LT9ikIS6jPQlEAX2cFZLeDzgcNo3Qwg.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/P3HWlncj9rJVWgtWNqEGjbx4Y0jdoGty1xxy.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/Ph6DOi35yFhOZlLsOrOGNZM7kHpg4zpz9vXK.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/c2RyC1sdBeESRDKCsGXS0d3K5YILF5mLtDi9.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/kwRNL6ZucpPC7G1RCmfFPChTFOUD4n4XRGax.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/KiidrRQHQOMZ8R4lo6G25TKMTtpc78ZH8D1I.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/BrqAiiPAh2B0hDp4e4eHvzKusRXMQHGxPlXa.jpg</url>
     </image>
     <address format="simple">
       <component name="addr1">ESTRADA DO MONTEIRO, 540</component>
@@ -2104,7 +2274,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <year>2024</year>
     <mileage>
       <unit>KM</unit>
-      <value>50000</value>
+      <value>1</value>
     </mileage>
     <state_of_vehicle>USED</state_of_vehicle>
     <price>147890.00 BRL</price>
@@ -2116,7 +2286,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <custom_label_0>DISPONIVEL</custom_label_0>
     <dealer_name>Mitsubishi Natsu - Niterói</dealer_name>
     <image>
-      <url>https://raion.app.br/faixas/2913260.jpg?v=9ebbefa1</url>
+      <url>https://raion.app.br/faixas/2913260.jpg?v=965f1848</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6625/vehicles/2913260/photos/Dvwr7qiUMWujRMqdfBNS5uNZm4ywLNGu.jpg</url>
@@ -2748,7 +2918,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     </mileage>
     <state_of_vehicle>USED</state_of_vehicle>
     <price>104890.00 BRL</price>
-    <exterior_color>Azul</exterior_color>
+    <exterior_color>Cinza</exterior_color>
     <fuel_type>GASOLINE</fuel_type>
     <transmission>AUTOMATIC</transmission>
     <body_style>SEDAN</body_style>
@@ -3196,7 +3366,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <year>2020</year>
     <mileage>
       <unit>KM</unit>
-      <value>63820</value>
+      <value>57708</value>
     </mileage>
     <state_of_vehicle>USED</state_of_vehicle>
     <price>139890.00 BRL</price>
@@ -3208,7 +3378,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <custom_label_0>DISPONIVEL</custom_label_0>
     <dealer_name>Taika Mitsubishi - Recreio</dealer_name>
     <image>
-      <url>https://raion.app.br/faixas/2871413.jpg?v=ef5d6370</url>
+      <url>https://raion.app.br/faixas/2871413.jpg?v=ff2bbe4b</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6699/vehicles/2871413/photos/sJCMiv8IeNSurxlg03vYPCNt5YRg3IUA.jpg</url>
@@ -4498,7 +4668,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
       <value>29203</value>
     </mileage>
     <state_of_vehicle>USED</state_of_vehicle>
-    <price>67890.00 BRL</price>
+    <price>69890.00 BRL</price>
     <exterior_color>Vermelho</exterior_color>
     <fuel_type>FLEX</fuel_type>
     <transmission>MANUAL</transmission>
@@ -4507,7 +4677,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <custom_label_0>DISPONIVEL</custom_label_0>
     <dealer_name>Nissan Keiko - Petrópolis</dealer_name>
     <image>
-      <url>https://raion.app.br/faixas/2935082.jpg?v=f7844d30</url>
+      <url>https://raion.app.br/faixas/2935082.jpg?v=670c4049</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6703/vehicles/2935082/photos/r32riaPpeKYMKtP2nSfZwPwQZQq4F6Ip.jpg</url>
@@ -4766,7 +4936,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
       <value>31777</value>
     </mileage>
     <state_of_vehicle>USED</state_of_vehicle>
-    <price>95890.00 BRL</price>
+    <price>101049.00 BRL</price>
     <exterior_color>Cinza</exterior_color>
     <fuel_type>FLEX</fuel_type>
     <transmission>AUTOMATIC</transmission>
@@ -4775,7 +4945,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <custom_label_0>DISPONIVEL</custom_label_0>
     <dealer_name>Raion Seminovos - Barra Mansa</dealer_name>
     <image>
-      <url>https://raion.app.br/faixas/2937923.jpg?v=1368af54</url>
+      <url>https://raion.app.br/faixas/2937923.jpg?v=e33e3a6b</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/7207/vehicles/2937923/photos/1vInASAKuBcu6vFcIAKx5gsq4Op82cMf.jpg</url>
@@ -6283,100 +6453,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <city>Nova Iguaçu</city>
     <region>RJ</region>
     <postal_code>26210-210</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
-    <vehicle_id>2881812</vehicle_id>
-    <title>Volkswagen VIRTUS 1.0 170 TSI AUTOMÁTICO</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Volkswagen%20VIRTUS%201.0%20170%20TSI%20AUTOM%C3%81TICO%202025%20%28c%C3%B3d.%202881812%29.%20%5BCATALOGO-META-KEIKO-CAMPO-GRANDE%5D</url>
-    <make>Volkswagen</make>
-    <model>VIRTUS</model>
-    <year>2025</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>20137</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>92890.00 BRL</price>
-    <exterior_color>Preto</exterior_color>
-    <fuel_type>FLEX</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SEDAN</body_style>
-    <trim>1.0 170 TSI AUTOMÁTICO</trim>
-    <custom_label_0>VENDIDO</custom_label_0>
-    <dealer_name>Nissan Keiko - Campo Grande</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2881812.jpg?v=ea1365bf</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/3Pvlyo5nSpqJWkFyMsJcwrBWxXDxXjZO.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/JmLE7E9xSxPDAEQTQzNsuCom2Zheuz8X.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/BsONpsQWAXOQpVglusEQkbf10M5ULVcq.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/c3sB1PIsAJOYn8SCsMKRXLM47704L6Ao.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/KdML6oR8kCNUNi7JYBuRvPw1NiZgpZvt.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/TDa5VKQMNjLxFruAHZoZ3oXSahWoffX7.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/8hCEj0BJ0c4ItDJ3DqtdNXoJwIedQdkG.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/vZmuWgRuGvSvbGsx7RQGjiCw3asHUN4r.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/iVHMCl0aunzDiUUNsbhJY9yhc5Vy9u0A.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/9r3LkUKGf2zbnEPFs67ZZk0GMMoibWgL.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/nDsS0LJoQ87DHlYmn7AWVutSvlH4CGP3.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/vXx3TVOdKzSA257IjGNflh0qW1LeR3Xf.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/IOAr5LMydYFwo15QrNB6HR2m1zA9qRYG.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/ZnUpoFEch6vRUkdr4BYDpCoqeEDVR55Q.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/Q3Mh8pJUyyp5Qvp1GAwtqGsYQlXW8iuO.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/HTehiEgHwhQ92G7r3pNAz0a2CHxCAA3m.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2881812/photos/CP9JZcI43evWeX7Q6iYG7g2BiEVYfoB5.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">ESTRADA DO MONTEIRO, 540</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">23045-830</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>ESTRADA DO MONTEIRO, 540</street_address>
-    <city>Rio de Janeiro</city>
-    <region>RJ</region>
-    <postal_code>23045-830</postal_code>
     <country>Brazil</country>
   </listing>
   <listing>
