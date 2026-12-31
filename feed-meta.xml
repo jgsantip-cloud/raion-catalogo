@@ -485,91 +485,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
-    <vehicle_id>2904110</vehicle_id>
-    <title>Chevrolet ONIX 1.0 TURBO FLEX PLUS LTZ AUTOMÁTICO</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Chevrolet%20ONIX%201.0%20TURBO%20FLEX%20PLUS%20LTZ%20AUTOM%C3%81TICO%202023%20%28c%C3%B3d.%202904110%29.%20%5BCATALOGO-META-KEIKO-DUQUE-DE-CAXIAS%5D</url>
-    <make>Chevrolet</make>
-    <model>ONIX</model>
-    <year>2023</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>102415</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>62890.00 BRL</price>
-    <exterior_color>Vermelho</exterior_color>
-    <fuel_type>FLEX</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SEDAN</body_style>
-    <trim>1.0 TURBO FLEX PLUS LTZ AUTOMÁTICO</trim>
-    <custom_label_0>DISPONIVEL</custom_label_0>
-    <dealer_name>Nissan Keiko - Duque de Caxias</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2904110.jpg?v=cd4357dc</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/nupt6pyX2YjFjG8KrRdDZy2SayvqlNiw.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/ho9b9A9VMJKeF9x7OIv0h2vFAopKB5bt.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/LfwfjAkWC0oaVcuBG1DNBO6oDoT7mMaQ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/dKjnndnCSx3ZOwo5udUOkvCLwDTVfOXg.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/yeOCjXYcYrzkX9f4YwbaYFm3NHWvK25U.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/wdAYNjAzPVaKQ47gsr5rYLSbEXTFL0NI.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/QK4KoUO15DdMUKZC6FT6sNY7S3rEkL3h.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/7bojLzMW3qw5e6NutYTsMEhTFaLx7Ndt.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/50V9EURA81RTyfJIhC4M3G6mqxpZszrg.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/ZWs6brScggp1FEDTY2farjxb3PzHgENB.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/Ldw1HahrXlcRYA5APwXoT77H03pT0Hme.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/TnZCnheVcXZo6y24KgMuftWiwwbrynuM.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/lM6YDld4nOVInPwNlxoE70wIKYMhKNlP.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/pAFcUjBd14ep3AMMxyFeMiqXCbQyFQMU.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">WASHINGTON LUIZ, 1375</component>
-      <component name="city">Duque de Caxias</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">25085-008</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>WASHINGTON LUIZ, 1375</street_address>
-    <city>Duque de Caxias</city>
-    <region>RJ</region>
-    <postal_code>25085-008</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
     <vehicle_id>2916489</vehicle_id>
     <title>Hyundai HB20 1.0 12V FLEX LIMITED MANUAL</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -2644,182 +2559,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
-    <vehicle_id>2926631</vehicle_id>
-    <title>Mitsubishi ECLIPSE CROSS 1.5 MIVEC TURBO GASOLINA HPE CVT</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Mitsubishi%20ECLIPSE%20CROSS%201.5%20MIVEC%20TURBO%20GASOLINA%20HPE%20CVT%202022%20%28c%C3%B3d.%202926631%29.%20%5BCATALOGO-META-RAION-BARRA%5D</url>
-    <make>Mitsubishi</make>
-    <model>ECLIPSE CROSS</model>
-    <year>2022</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>60058</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>103890.00 BRL</price>
-    <exterior_color>Cinza</exterior_color>
-    <fuel_type>GASOLINE</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SUV</body_style>
-    <trim>1.5 MIVEC TURBO GASOLINA HPE CVT</trim>
-    <custom_label_0>DISPONIVEL</custom_label_0>
-    <dealer_name>Mitsubishi Raion - Barra</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2926631.jpg?v=d661538f</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/bWpb1ker6dN0LQB1MLvX3KLmkR4MPbak.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/RDs64qfu3rwHoRxWrWuKjeOMlmrUksCw.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/dYQCAmjTfa4NjYUP3da4jDbLFZ6w7cuO.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/8rqebDv2uURlzhAbvsIHB0Hp1LLLGQhC.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/yDbBjXto9dExpoQAsbVzAZsYVK1lCqDe.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/Sj73tGbIvP1YrNZdc1jJuLQs8pFxMWhv.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/KeKrlDqrkQlx8jOXiSYOPNQibvFyV48v.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/seK1lCnzvtux6a3F24UA9u3XHW9VqABv.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/ISRTKYb4XuXsPxTpeS4JXZmddtYfphHq.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/DSDJs5SkgHPE6LDxkxvDTI7goofuUEJA.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/XKCneCBfSQ2emPdQE23QWeApy16szI1g.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/MGcv1dLmzd6PZ37DgYeHVZoYzgcq5oKQ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/FkAJhPrVgGpN4nZhj2e5hcHxjBxPPGjq.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/vkPdrgVklLZTneSq4hgF4SLMOvDp6CHL.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/T7tGVYvebm8xkSSfz58VxrcCB8RZjFWt.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/k1ykiPpwl9vR1AAop5zeZsHoPceDYPFW.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">Av das Américas, 1730</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">22640-101</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>Av das Américas, 1730</street_address>
-    <city>Rio de Janeiro</city>
-    <region>RJ</region>
-    <postal_code>22640-101</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
-    <vehicle_id>2933119</vehicle_id>
-    <title>Nissan SENTRA 2.0 16V GASOLINA ADVANCE XTRONIC</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Nissan%20SENTRA%202.0%2016V%20GASOLINA%20ADVANCE%20XTRONIC%202025%20%28c%C3%B3d.%202933119%29.%20%5BCATALOGO-META-RAION-BARRA%5D</url>
-    <make>Nissan</make>
-    <model>SENTRA</model>
-    <year>2025</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>42000</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>104890.00 BRL</price>
-    <exterior_color>Cinza</exterior_color>
-    <fuel_type>GASOLINE</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SEDAN</body_style>
-    <trim>2.0 16V GASOLINA ADVANCE XTRONIC</trim>
-    <custom_label_0>DISPONIVEL</custom_label_0>
-    <dealer_name>Mitsubishi Raion - Barra</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2933119.jpg?v=b944b96c</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/tza2moBVe3Y6VovWhAxc1Od7yIL393Pn.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/xAqolghvua0OBDCl4mLIgvEx0Z2rvxCp.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/SSHyF10Rzw1RjuVDofJTxc5nAHzoT9vP.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/Re9yvkwUHDCgXKVJsUDBRSBtwmdefjSh.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/SUwvX5Xj0fhkpNi2hALCAJR5TeQfFEMb.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/3OnOQLOD5Dvgp14Zv7ctcNwRctmCdKgq.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/xLEY93sK4yw7hhbQV6ZMuXMpXGMbG2fJ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/1uEOtVmhCSirNQ2Zbjy5W0ONk0XWEFjJ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/Pap8O7u8JyC8QMziqanjI0v0OkS5xEGR.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/pHRjr5w3YGOQr17hpQ7fXj5aTlXacOJm.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/5SB3RloEEV6sWbDosB6FRHdDTB4Bj24o.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/eJnj5dqovTyM16KQh6EBvXxrHaUJ271c.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/0NWLUkQHTanyIdTBSVvQTMJB83sPIzIA.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/nMEEMjoElHBzuXn3KdTffa4UNyYHmqSm.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">Av das Américas, 1730</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">22640-101</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>Av das Américas, 1730</street_address>
-    <city>Rio de Janeiro</city>
-    <region>RJ</region>
-    <postal_code>22640-101</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
     <vehicle_id>2933969</vehicle_id>
     <title>Mitsubishi ECLIPSE CROSS 1.5 MIVEC TURBO GASOLINA HPE CVT</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -3681,13 +3420,10 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <custom_label_0>DISPONIVEL</custom_label_0>
     <dealer_name>Raion ZEEKR - Barra</dealer_name>
     <image>
-      <url>https://raion.app.br/faixas/2555381.jpg?v=15adcb6b</url>
+      <url>https://raion.app.br/faixas/2555381.jpg?v=24315efa</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/CGgGE4hyYByZC6qRfkfTebgSFmoMbJXQSidI.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/Y29oEkSLDPdFdtKT5SvjCXQpSUzIqydrkV4r.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/YDf2pr3FoEZI9mSNE5I5E6sb7BJvjcTJUi1D.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/zOeHReJVuWLfQttK8TvUqncBY1K77Mr3Gdiz.jpg</url>
@@ -3696,73 +3432,34 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
       <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/mx6kbMGWc4shgrjGOSWZQ6Grm5o6OTTdonhF.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/b08RGoAcmshUQ1UISNRlxYvnKVIHBHkv1DiU.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/VqTkShL5IM4kb3Gbc0ePKoaJRqqwg7C339DP.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/ZQoBjNOYiDnEZYp5MRG3SxLl4ZYwY1nVXNve.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/lu8zaHqGCJt4nU7rvKkKv6G0QI1BEHZCuclW.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/ZQoBjNOYiDnEZYp5MRG3SxLl4ZYwY1nVXNve.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/ntEfgaGO0wR9C2Z2zOcxADWFj7pcNdpGNlCR.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/DRzLJrRL6tKNmXMWBwJ1eh1WwhqoLUr1xbcu.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/B4WVN5JwFallQhlwZqTJ0lLVmIELJb7MwzTz.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/VRBZCPa1pztN2AXdTqnl1skJdoL0aO2EEhrk.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/2l19tMjIUYwy9ggpoJ1E8Cn0rEkgoDKWng0L.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/B4WVN5JwFallQhlwZqTJ0lLVmIELJb7MwzTz.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/HFkA58HHReIF6MnsBNcIcYUY0ThMAPIn8upB.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/4RzxtQ9rc30pFtFoR2WwxCoA3Xrh7Vmm7TCV.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/7fZymemPBwQskR9zWfwLg3UXWZrXTDIeW5Iq.jpg</url>
-    </image>
-    <image>
       <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/32Vdob5O3rKfwo1VmH9xuYtEZtJq8RpaAYHG.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/nSPHNcbFhX8s4PNbPfFxhpyKvIusS3sx3kEW.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/tI2fv3ICErxn2I2ffpC3NJN5fY6Mm9dgusmS.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/CNyluTPXygNlaYNxOT7lYYDoGYJskYYh4WkW.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/AE8lqwIm5irmDjVr55qpdSNMprwsu8NnpFXM.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/iCTFQPqwXgIyiecuugwVtBimCYD8Rdpowt8u.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/AE8lqwIm5irmDjVr55qpdSNMprwsu8NnpFXM.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/bwA6o4A6xdfaOlsGi7mknYPII2WMbVDBGYam.jpg</url>
-    </image>
-    <image>
       <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/6EqfIcxx0Fr4G2vHyZcvfLgy9Hxs8ZbAZbtt.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/oY2tf1RK05B7acc8esqcDfTtksrWsJr6qnIE.jpg</url>
-    </image>
-    <image>
       <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/XBJeXvfCYhkjQB9LyqtktK4BZ6VhCLMCetW6.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/3yi5dORxkfT8w2schyFgfVbo4CZlBcl8DCwp.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2555381/photos/Q9td6DqAbPkTTHISWpFR5b9Twu4IxLZQHaJu.jpg</url>
@@ -3811,13 +3508,13 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <custom_label_0>DISPONIVEL</custom_label_0>
     <dealer_name>Raion ZEEKR - Barra</dealer_name>
     <image>
-      <url>https://raion.app.br/faixas/2875555.jpg?v=8eff91ff</url>
+      <url>https://raion.app.br/faixas/2875555.jpg?v=03d763c0</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-BPx2AQI2Sxac9mCqYxK0kYH30UrNlSXM.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-4R4RL3wwRbnCmebAqGx07tSVaGDdQFOg.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-qcbA8dp8FYhheutzP1wYgyY4qEDTF8U6.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-RGlj7EKCErwGvdnVQ8M86PeaZmRZRUUH.jpg</url>
@@ -3835,16 +3532,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
       <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-OiuHpS7AKiKDaHptMwTvMMyxsjZ9red6.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-0kFrSUXoKDpShIJyR6BKyyHLjSR249Zo.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-XzWujoiQi5zLlwxIGBaTD3vmS1NIj4WW.jpg</url>
-    </image>
-    <image>
       <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-2JN80rJAKmjaan9IOG9vimR11mNMogOC.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-yxAC1zdjkVsFHB5y5CL6SaAx0a3kPn4z.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-BRY7eAUCiXlITsC8OM1gO6ZqXGYIXJhM.jpg</url>
@@ -3853,22 +3541,31 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
       <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-F70Rw0Shz7OsoYGQTZDYjzBJkBERc6TL.jpg</url>
     </image>
     <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-XzWujoiQi5zLlwxIGBaTD3vmS1NIj4WW.jpg</url>
+    </image>
+    <image>
       <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-8BENAYigTWruxevsJjGnKHfhRNWf6bBp.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-204Fok1iRU5yARMoTfeyIHvrYoHlQmV1.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-XBwwloR1hfWK6toCJ5IwA7NasaMyQyOc.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-JGWRjJz6Xca7mRuQZfaLx6310UM9cW4C.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-wmNGBeeeywBmeDSNvPvZs6Z7aZ5ALZq2.jpg</url>
     </image>
     <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-0kFrSUXoKDpShIJyR6BKyyHLjSR249Zo.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-JGWRjJz6Xca7mRuQZfaLx6310UM9cW4C.jpg</url>
+    </image>
+    <image>
       <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-bcR2bsHM37byFiVHa0WMsyuXKA35cJbf.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-yxAC1zdjkVsFHB5y5CL6SaAx0a3kPn4z.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-XBwwloR1hfWK6toCJ5IwA7NasaMyQyOc.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-204Fok1iRU5yARMoTfeyIHvrYoHlQmV1.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2875555/photos/app-photos-8JwyNiGGPguVjCOXhejf1SO78wlxb9Nd.jpg</url>
@@ -4174,15 +3871,15 @@ Venha conhecer nossas opções e escolher seu próximo automóvel!</description>
   </listing>
   <listing>
     <vehicle_id>2920375</vehicle_id>
-    <title>Gwm ORA 03</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar.
- 
-Venha escolher seu novo veículo! 
+    <title>Gwm ORA 03 48 KW ELÉTRICO SKIN</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
 Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/5521966300557?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Gwm%20ORA%2003%202024%20%28c%C3%B3d.%202920375%29.%20%5BCATALOGO-META-ZEEKR-BARRA%5D</url>
+    <url>https://wa.me/5521966300557?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Gwm%20ORA%2003%2048%20KW%20EL%C3%89TRICO%20SKIN%202024%20%28c%C3%B3d.%202920375%29.%20%5BCATALOGO-META-ZEEKR-BARRA%5D</url>
     <make>Gwm</make>
     <model>ORA 03</model>
     <year>2024</year>
@@ -4193,14 +3890,20 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <state_of_vehicle>USED</state_of_vehicle>
     <price>129890.00 BRL</price>
     <exterior_color>Branco</exterior_color>
-    <body_style>OTHER</body_style>
+    <fuel_type>ELECTRIC</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SUV</body_style>
+    <trim>48 KW ELÉTRICO SKIN</trim>
     <custom_label_0>DISPONIVEL</custom_label_0>
     <dealer_name>Raion ZEEKR - Barra</dealer_name>
     <image>
-      <url>https://raion.app.br/faixas/2920375.jpg?v=f67abf1e</url>
+      <url>https://raion.app.br/faixas/2920375.jpg?v=2e3b3868</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/9ks8Vc4ZIXzp62Fb0cXCUBZdA1kcKCdR.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/kHgQBgOknkmGlop6m4JURMHFDOurGNqK.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/D1qYalRRreZoXOWRyv70SmDo5eWkpC2V.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/Q5GB7XQMfHpEDsdDT3suLwYu5bZQsKEV.jpg</url>
@@ -4215,25 +3918,22 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
       <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/w3PVcOESJAkOSVrNciGITwLUhg3t46g2.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/ELCn1lhKY0znDgmHEE46a6oGToeyFuXp.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/EBgsq6dsOL9eRja0WUoEemblLr9i8Vay.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/5h9PaVcr6BQ8AF3oeqEXFmgUGilrRLo9.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/XRRJFUpWhT22YjkNEWO9w1s239mds89m.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/5h9PaVcr6BQ8AF3oeqEXFmgUGilrRLo9.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/5V3WlPOaJXgjJcxrrK1vgZEDDssyll8s.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/5V3WlPOaJXgjJcxrrK1vgZEDDssyll8s.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/ELCn1lhKY0znDgmHEE46a6oGToeyFuXp.jpg</url>
     </image>
     <image>
       <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/Wf0HCNkSN8yx0uXCJU9QWKgLc3TXABlU.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/kHgQBgOknkmGlop6m4JURMHFDOurGNqK.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2920375/photos/EBgsq6dsOL9eRja0WUoEemblLr9i8Vay.jpg</url>
     </image>
     <address format="simple">
       <component name="addr1">Avenida das Américas, 1650</component>
@@ -4249,7 +3949,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
-    <vehicle_id>2945833</vehicle_id>
+    <vehicle_id>2947976</vehicle_id>
     <title>Fiat FASTBACK 1.0 TURBO 200 FLEX IMPETUS CVT</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
 Contamos com uma equipe especializada para atendimento presencial e online. 
@@ -4258,13 +3958,13 @@ Todos os nossos veículos possuem Vistoria Cautelar.
  
 Venha escolher seu novo veículo! 
 Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/5521966300557?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Fiat%20FASTBACK%201.0%20TURBO%20200%20FLEX%20IMPETUS%20CVT%202024%20%28c%C3%B3d.%202945833%29.%20%5BCATALOGO-META-ZEEKR-BARRA%5D</url>
+    <url>https://wa.me/5521966300557?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Fiat%20FASTBACK%201.0%20TURBO%20200%20FLEX%20IMPETUS%20CVT%202024%20%28c%C3%B3d.%202947976%29.%20%5BCATALOGO-META-ZEEKR-BARRA%5D</url>
     <make>Fiat</make>
     <model>FASTBACK</model>
     <year>2024</year>
     <mileage>
       <unit>KM</unit>
-      <value>22500</value>
+      <value>23000</value>
     </mileage>
     <state_of_vehicle>USED</state_of_vehicle>
     <price>102890.00 BRL</price>
@@ -4276,73 +3976,49 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <custom_label_0>DISPONIVEL</custom_label_0>
     <dealer_name>Raion ZEEKR - Barra</dealer_name>
     <image>
-      <url>https://raion.app.br/faixas/2945833.jpg?v=37647fdb</url>
+      <url>https://raion.app.br/faixas/2947976.jpg?v=1ab69ac4</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-WwlAy0EHU7S2xOeZsH887PKtOW2tBODu.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/GzHGrUDTHiv61wyG9ppD7r2WME0cnGmF.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-YLhZPCDHdKGgCyDaxWAX698RFRkaqr0A.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/jIrOUaxgA93yo56JsuakTR9qO4VDNf1v.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-wYJ1VdY4d3pUeLYYpZHBag5L2EhWe7tc.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/GY2UpIXyxllgRjy2F7tiP9j0SJHxoVql.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-JyhuPJQqKd1WDA4X7LkP94kmgsp9UCyf.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/W88AryRJChb3118BM0FsWB7aE9VZ1Ya2.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-muaH7JC2GpuRWJYQfbIQ2XAWhTW9QJhb.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/5GTYwQhyf0lTZ4VXagANxX5G6kZ1VRDX.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-F3yarPza7qauF9dAt8qLqmNGcUTwhDSy.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/sqbkCEB7LoII7Z8NOSAx5mEohX7FugPi.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-DcAYo3Cg2W6iK6KR2cIESE5fsiCEuCsJ.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/KLvSNl5LQ8Gkn38a0G9x9yCE7eFfvxFP.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-ck7gMzEz6dWeYm79tNISqWoECsSane3g.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/8vAmlxnx1xzDZqyjSyPXobvkRC9SLihN.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-ZW6iRwBCjthuf1DxjDZSSsbfjjyVID5Z.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/VkqLNlp3mka5xHfF6XLOa9chSERuJipb.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-VVukpO0FjFnT3ig6sdjByT7aOfaB5nCX.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/uo2naJrkBKi8DAVVwhRyz4QfGu0Silmq.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-0nkk81MNvZ3Z9jbcW7L9JG6QbGFIFFt4.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/cVdSYU7XzFTs0vZs5m2d6QKUIkphJ1Qa.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-TgQ6RiiOYO5p9bTEy9guNkElEhbk5PBQ.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/Hw5aNBvXYquyFMJZDjkaVvzaolM4sXWu.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-qhVZIKAK387lA7aogSJOG2OeGaA0z48h.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/GpVE79A35VwjEetm6S4hlrylkNDmeg0a.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-yjfyELRCj9Rq7KSgYd0Pvv4cJLa0T71k.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-WW5cGSWCHxlVl5MbU4cxi0DgEuMvwXlh.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-zgEOQzmLgVl4Xq6STLqLfCZy5UgB45PE.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-j7LEJalu01M9tRXRiS1GLkbGCDdGSfQE.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-SRsT2nwd1Orn3M5OGnGgQSJuN6nGZQxi.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-JgYbpTNjeIr9uvUB2qGCyQFqVthGToMG.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-p6xY3LyFWfuOLPCYAmAm9DwdkKlefl1A.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-NbSWMnU52PBFRGZHLH3qK7gGsjy4HDPm.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-GftR6nQr7usKXRXr2Bdpi0D3y9WTYQ4h.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2947976/photos/wItoWf8qEiFn6KZrkVR0ngX0AgvhJD3P.jpg</url>
     </image>
     <address format="simple">
       <component name="addr1">Avenida das Américas, 1650</component>
@@ -4358,7 +4034,7 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
-    <vehicle_id>2957797</vehicle_id>
+    <vehicle_id>2960760</vehicle_id>
     <title>Zeekr X 66 Kw Elétrico Flagship Awd</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
 Contamos com uma equipe especializada para atendimento presencial e online. 
@@ -4367,7 +4043,7 @@ Todos os nossos veículos possuem Vistoria Cautelar.
  
 Venha escolher seu novo veículo! 
 Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/5521966300557?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Zeekr%20X%2066%20Kw%20El%C3%A9trico%20Flagship%20Awd%202025%20%28c%C3%B3d.%202957797%29.%20%5BCATALOGO-META-ZEEKR-BARRA%5D</url>
+    <url>https://wa.me/5521966300557?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Zeekr%20X%2066%20Kw%20El%C3%A9trico%20Flagship%20Awd%202025%20%28c%C3%B3d.%202960760%29.%20%5BCATALOGO-META-ZEEKR-BARRA%5D</url>
     <make>Zeekr</make>
     <model>X</model>
     <year>2025</year>
@@ -4385,58 +4061,52 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <custom_label_0>DISPONIVEL</custom_label_0>
     <dealer_name>Raion ZEEKR - Barra</dealer_name>
     <image>
-      <url>https://raion.app.br/faixas/2957797.jpg?v=7fd18412</url>
+      <url>https://raion.app.br/faixas/2960760.jpg?v=7fd18412</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/B0ptYSJAsAG9ibyQ5uUOMKQrC7iA5fFo.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/RMPCMSKIKPpUWFBxIq8Y3I1XHoxX43Ez.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/S5XoWQ3vsPZxvZXZCtMNdGMs7NQf288B.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/51EYZhng5GUivi8f8RmtdHVfkBywpmp7.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/ndguVBt1zBB0CCL959ociNTwyJJVYItj.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/oZo8dTnWBJCblsfwujMH7SzM2u4POle1.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/o0AxiiBNw47NT0qyOzjrJOvHe96n9Up2.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/j6P6kz8aM0RavyqWmnayHJZe6sIQMrHg.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/JRJWrirkM4XwQ8R9JXw8IhGcN84NTWEI.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/mfhfRpNuQ8TXldNjMvk1dZHrMk3sj6xt.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/4rcpKWm3qcwdZFrrUBLSXDYqN1mkEzWi.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/7stcDeEECIMjrdcdwXoTWM0QGb34UJ1f.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/WvmoHKfNIZdaPFfFPEDytQ05p5BYe02C.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/zbvhinLY0zmiafxTBZn1VtfcvE431e8x.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/SX4ttPSU0MNedpi8MHbdQsprY1IAXwv7.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/7VUnKehUO0hxUFtOqzEXY28eEKHtGLO5.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/uLSLDFsRCfGQ7Aw3Zae50iTgejh6NNEL.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/NbsvKuRaGvlCR3WNmUYB6K0j0GsxNrMI.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/1UJiub6bFb3QN6opwtrL6T70O7gQeJts.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/hHCNY7lOoGeEd0c24ANqh2xjioHTi1Oo.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/9n0inpoZrReltTMhyMl105zT7hqch6JA.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/deCaiptV4eeKWhdvGkvrhO9AZ71mXGPk.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/1tlevDXH9iNWF2j7AP5vJCzOhI83hRIM.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/eL0m7vln8jFByLzuId6QL4WhKYSpzbyb.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/FcMsgqpn2o64cbvI2Yn7xxZ4jwTZ0WO5.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/Hb2lAFebsu8xixDGmChAigMff6q02xoY.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/tjgzMz0SgyxMpDtv0VmZH33ubDczryco.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/qh9XlFVHXRLJ4ZmvPeTdPC9Y1lWnIU3b.jpg</url>
     </image>
     <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/qFJyTFgL1KHs6wkxZ2mX4EIfiLFU3G0G.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/k7cHjI5uCQg683q7zT2y6BrU8zgjdHSq.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/DsimZiQZjsD3C91Ji7Ji5ELt6kqUJeGF.jpg</url>
+      <url>https://s3.agsistema.net/6701/vehicles/2960760/photos/YgexmjHNypkJxG7idq5xIlrd6fWwbAk8.jpg</url>
     </image>
     <address format="simple">
       <component name="addr1">Avenida das Américas, 1650</component>
@@ -4699,6 +4369,97 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
+    <vehicle_id>2930832</vehicle_id>
+    <title>Fiat PULSE 1.0 TURBO 200 FLEX AUDACE CVT</title>
+    <description>Fiat PULSE 1.0 TURBO 200 FLEX AUDACE CVT</description>
+    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Fiat%20PULSE%201.0%20TURBO%20200%20FLEX%20AUDACE%20CVT%202025%20%28c%C3%B3d.%202930832%29.%20%5BCATALOGO-META-SEMINOVOS-BARRA-MANSA%5D</url>
+    <make>Fiat</make>
+    <model>PULSE</model>
+    <year>2025</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>26270</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>97890.00 BRL</price>
+    <exterior_color>Azul</exterior_color>
+    <fuel_type>FLEX</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SUV</body_style>
+    <trim>1.0 TURBO 200 FLEX AUDACE CVT</trim>
+    <custom_label_0>DISPONIVEL</custom_label_0>
+    <dealer_name>Raion Seminovos - Barra Mansa</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2930832.jpg?v=c50f9304</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/cZn2n02Uau2Ajt9kVVDlJOJfSVVtsgwK.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/bAdZXIM71bKBRrA6NqrD9tG39ikUWZ7F.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/hV45dfFlNakXsUJk4mMGyqOPHveuvQKq.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/YaKW4pD3xxkElPAvvReGqUU3Yug6DTP9.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/18m6CJamBGKu5COCIcmMxyeBMzitCAhA.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/1v9xXjHECCCadrHC2jM0N7qXMfWoX18x.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/v2qYgZzBJYyaKlFlbobVm76LSc3DfLjk.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/ew2U9AJWlImHsYARZQo7W9KFnP61ZORv.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/sAnCNcYQNY6DklJfShgQCjMpd5wLobzz.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/iBkHmujj4FpJSBks0OBCLLReZ0bIzoWg.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/XpFZiLbYmyiEqx65MP6Zl7mFAnmE0JnZ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/962O5FGglxesthuw4JMi05c8itVVXY3F.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/ZPiiUH5O2i116JXMy97H74FAGte5PKHI.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/nPjNzrwmuOyv6Wg3B9mh4vI6eJ8hplFh.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/buK4J8TnoZK3JEgXzMexnrTsbXlnpZwW.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/GWIWmF8UJFuvRfJ0gbzNX2YNEIWU6mX2.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/zOfNTovgsiw3yMIHvKKBJ0ZY16rFcete.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/7207/vehicles/2930832/photos/le5WZHLMf7S8mmvQCh1i5ov4bwzvwAQA.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">RUA ANTONIO LUIZ PIRES, 20</component>
+      <component name="city">Barra Mansa</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">27332-360</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>RUA ANTONIO LUIZ PIRES, 20</street_address>
+    <city>Barra Mansa</city>
+    <region>RJ</region>
+    <postal_code>27332-360</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
     <vehicle_id>2937923</vehicle_id>
     <title>Volkswagen VIRTUS 1.0 200 TSI COMFORTLINE AUTOMÁTICO</title>
     <description>Volkswagen VIRTUS 1.0 200 TSI COMFORTLINE AUTOMÁTICO</description>
@@ -4778,106 +4539,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <city>Barra Mansa</city>
     <region>RJ</region>
     <postal_code>27332-360</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
-    <vehicle_id>2726834</vehicle_id>
-    <title>Mitsubishi OUTLANDER SPORT 2.0 MIVEC FLEX HPE AWD AUTOMÁTICO</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Mitsubishi%20OUTLANDER%20SPORT%202.0%20MIVEC%20FLEX%20HPE%20AWD%20AUTOM%C3%81TICO%202022%20%28c%C3%B3d.%202726834%29.%20%5BCATALOGO-META-NATSU-NITEROI%5D</url>
-    <make>Mitsubishi</make>
-    <model>OUTLANDER SPORT</model>
-    <year>2022</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>66872</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>112890.00 BRL</price>
-    <exterior_color>Prata</exterior_color>
-    <fuel_type>FLEX</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SUV</body_style>
-    <trim>2.0 MIVEC FLEX HPE AWD AUTOMÁTICO</trim>
-    <custom_label_0>VENDIDO</custom_label_0>
-    <dealer_name>Mitsubishi Natsu - Niterói</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2726834.jpg?v=14e364e6</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/8xyykqerGUPxdIPp3my451rsiTOHkDTv.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/G0jdxaP46WIDAG47pteYoLaB1u2DtD27.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/GlhWkqOjldlqD1IrR7iR73wK1SlAdyqj.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/aBRWtzJBsmK2hLnTy2TKvuMnSoSlkMW8.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/MTrQYWO2RsTag5sClqWgtPVVJfcqELMn.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/Gpny9CVckLMvNipAYlvYsXEiNbdnRzKY.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/CQL7y5R0qljKJSO7EP0j2AF8AYXu9jOi.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/uycvHbqLgI6PW2KSIbUC6YoagvN4wmLp.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/EBb6ol4nH3YOLVJRKDzLGQabrZFFHnP8.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/D8DRbsh5EchvYUNHs3UBFecHrEx5foDu.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/mclJrGFZyp1B1cuRCas8kcO8JBINzPHx.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/HwE8BWrtqxuJPknDcxG7Bk30nFMrtww1.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/9rO0jwihQbFtpY9ntPfAejneZnBMPful.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/dYk1TKYLel1cRxisYetoOyrcDMikeONn.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/HJ1xb77mHzZFvyxuSeGppysh4aFmwhfg.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/i8QDreiNHGwKr9ZEZypRD6NTnISwe1Hi.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/X7FsQO55jqNRj1TDMTvg2fOPXPhMCDGQ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/oY5Gqi205c9VEAKrU1IBdsBf80p57FDD.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6625/vehicles/2726834/photos/IGkc6w29nddglM6eyc0p0Y1XlOeY06X5.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">FRANCISCO DA CRUZ NUNES, 4830</component>
-      <component name="city">Niterói</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">24350-310</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>FRANCISCO DA CRUZ NUNES, 4830</street_address>
-    <city>Niterói</city>
-    <region>RJ</region>
-    <postal_code>24350-310</postal_code>
     <country>Brazil</country>
   </listing>
   <listing>
@@ -5973,100 +5634,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
-    <vehicle_id>2878475</vehicle_id>
-    <title>Renault KWID 1.0 12V SCE FLEX INTENSE MANUAL</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Renault%20KWID%201.0%2012V%20SCE%20FLEX%20INTENSE%20MANUAL%202025%20%28c%C3%B3d.%202878475%29.%20%5BCATALOGO-META-KEIKO-CAMPO-GRANDE%5D</url>
-    <make>Renault</make>
-    <model>KWID</model>
-    <year>2025</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>11001</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>59890.00 BRL</price>
-    <exterior_color>Prata</exterior_color>
-    <fuel_type>FLEX</fuel_type>
-    <transmission>MANUAL</transmission>
-    <body_style>HATCHBACK</body_style>
-    <trim>1.0 12V SCE FLEX INTENSE MANUAL</trim>
-    <custom_label_0>VENDIDO</custom_label_0>
-    <dealer_name>Nissan Keiko - Campo Grande</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2878475.jpg?v=a5051fdd</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/0SpwFQoh8IxArChMEKGkpCbGJIWYp6ca.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/HNjgyyUp75kbq7h2LhQJexvz94M7vRO5.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/wY7KgOPHk6hGds6ezJlAyUvAEswGk8In.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/wyM1CAp6tWewptCfngeDWbzBB8eJA8cr.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/zWGqrVCzdGyy4MYw9UYZQHDGkUOhzX4g.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/rq8BLHmUqqT9HNTK9j3DTgMNj252dfRQ.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/tdERYNKoMzTqiFLSN97DXOsgwWOqD83Q.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/PR0CnVLql9liRo3hsb8uQHjHnGAaqCH9.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/zZ3PMXCcvoCUhDB76XT0rTC0fA8Z3gUV.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/BBPdM5mcbUgVEkMj9w9K9cSy8OEwzODR.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/43Uz8wydXKTprAMTUXOhHBy6BB2W1IJv.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/h80ES4z9lPsPOAOpgbRBhjNp8I9c0ZOe.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/dUyAeQucOrNaEixFLftCcw0ssFXhk1UC.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/OaAD9hXV0bGCjIRjR4j6pDlIUNut1EGm.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/akx3LyfZMl5A8oBPc8CjbTSdGrAzcpW8.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/37C924URcQPvF9pYnExYWvnJbmEgzbVj.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6596/vehicles/2878475/photos/eoLtcTfw4r16CgtgmmpLy1ATEPz44lOd.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">ESTRADA DO MONTEIRO, 540</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">23045-830</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>ESTRADA DO MONTEIRO, 540</street_address>
-    <city>Rio de Janeiro</city>
-    <region>RJ</region>
-    <postal_code>23045-830</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
     <vehicle_id>2888148</vehicle_id>
     <title>Mitsubishi TRITON 2.4 BITURBO DIESEL CD HPE-S 4X4 AUTOMÁTICO</title>
     <description>Somos um grupo de 14 concessionárias , Raion , que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -6953,88 +6520,6 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
-    <vehicle_id>2888781</vehicle_id>
-    <title>Mitsubishi ECLIPSE CROSS 1.5 MIVEC TURBO GASOLINA HPE CVT</title>
-    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
-Contamos com uma equipe especializada para atendimento presencial e online. 
- 
-Todos os nossos veículos possuem Vistoria Cautelar. 
- 
-Venha escolher seu novo veículo! 
-Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
-    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Mitsubishi%20ECLIPSE%20CROSS%201.5%20MIVEC%20TURBO%20GASOLINA%20HPE%20CVT%202022%20%28c%C3%B3d.%202888781%29.%20%5BCATALOGO-META-RAION-BARRA%5D</url>
-    <make>Mitsubishi</make>
-    <model>ECLIPSE CROSS</model>
-    <year>2022</year>
-    <mileage>
-      <unit>KM</unit>
-      <value>41962</value>
-    </mileage>
-    <state_of_vehicle>USED</state_of_vehicle>
-    <price>109890.00 BRL</price>
-    <exterior_color>Prata</exterior_color>
-    <fuel_type>GASOLINE</fuel_type>
-    <transmission>AUTOMATIC</transmission>
-    <body_style>SUV</body_style>
-    <trim>1.5 MIVEC TURBO GASOLINA HPE CVT</trim>
-    <custom_label_0>VENDIDO</custom_label_0>
-    <dealer_name>Mitsubishi Raion - Barra</dealer_name>
-    <image>
-      <url>https://raion.app.br/faixas/2888781.jpg?v=35141d80</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/v3hruRqFaRWg25dX3m4MkqiWzGkz3sFP.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/nIwKTdRwaslasLYhI5qfFSVPuunJHLp3.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/emnLzfzh046VKgQGL0IIIYSoX6e0s4mn.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/IThEOkc2lxZxP8aFVFzIxmTj8aiuNvNl.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/4r4F1xLUjyXYo2ia6cMYdJ7ensvPZQHX.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/Kep60vrSeibzo8btIbJwGKToP1vuq2u7.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/HtsdcqHIJ8zxQPQOUkwTyr18CT80AiBW.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/mzct9mUioffOmONKu9MMcT4HpEtWlO1f.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/Ws89qjgaD0qhnL0EANFDFINdEqfdi5Gr.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/Pbj5MkAXjkMNUtBkNqClMaJ2OGAzR7tj.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/ngHEUrIpZiRM22hyM4KMqLdlVwTWmS1m.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/BzC7Vnk6bDw5HwX8RAqZ7MSFv6q0QzAO.jpg</url>
-    </image>
-    <image>
-      <url>https://s3.agsistema.net/6698/vehicles/2888781/photos/Ve54fgUwJewbxnwg9ZFNYxtBQG6EsPZv.jpg</url>
-    </image>
-    <address format="simple">
-      <component name="addr1">Av das Américas, 1730</component>
-      <component name="city">Rio de Janeiro</component>
-      <component name="region">RJ</component>
-      <component name="postal_code">22640-101</component>
-      <component name="country">Brazil</component>
-    </address>
-    <street_address>Av das Américas, 1730</street_address>
-    <city>Rio de Janeiro</city>
-    <region>RJ</region>
-    <postal_code>22640-101</postal_code>
-    <country>Brazil</country>
-  </listing>
-  <listing>
     <vehicle_id>2894368</vehicle_id>
     <title>Nissan VERSA 1.6 16V FLEX ADVANCE XTRONIC</title>
     <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -7202,6 +6687,91 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <city>Rio de Janeiro</city>
     <region>RJ</region>
     <postal_code>25665-135</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
+    <vehicle_id>2904110</vehicle_id>
+    <title>Chevrolet ONIX 1.0 TURBO FLEX PLUS LTZ AUTOMÁTICO</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552124218290?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Chevrolet%20ONIX%201.0%20TURBO%20FLEX%20PLUS%20LTZ%20AUTOM%C3%81TICO%202023%20%28c%C3%B3d.%202904110%29.%20%5BCATALOGO-META-KEIKO-DUQUE-DE-CAXIAS%5D</url>
+    <make>Chevrolet</make>
+    <model>ONIX</model>
+    <year>2023</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>102415</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>62890.00 BRL</price>
+    <exterior_color>Vermelho</exterior_color>
+    <fuel_type>FLEX</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SEDAN</body_style>
+    <trim>1.0 TURBO FLEX PLUS LTZ AUTOMÁTICO</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Nissan Keiko - Duque de Caxias</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2904110.jpg?v=cd4357dc</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/nupt6pyX2YjFjG8KrRdDZy2SayvqlNiw.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/ho9b9A9VMJKeF9x7OIv0h2vFAopKB5bt.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/LfwfjAkWC0oaVcuBG1DNBO6oDoT7mMaQ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/dKjnndnCSx3ZOwo5udUOkvCLwDTVfOXg.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/yeOCjXYcYrzkX9f4YwbaYFm3NHWvK25U.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/wdAYNjAzPVaKQ47gsr5rYLSbEXTFL0NI.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/QK4KoUO15DdMUKZC6FT6sNY7S3rEkL3h.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/7bojLzMW3qw5e6NutYTsMEhTFaLx7Ndt.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/50V9EURA81RTyfJIhC4M3G6mqxpZszrg.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/ZWs6brScggp1FEDTY2farjxb3PzHgENB.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/Ldw1HahrXlcRYA5APwXoT77H03pT0Hme.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/TnZCnheVcXZo6y24KgMuftWiwwbrynuM.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/lM6YDld4nOVInPwNlxoE70wIKYMhKNlP.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6595/vehicles/2904110/photos/pAFcUjBd14ep3AMMxyFeMiqXCbQyFQMU.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">WASHINGTON LUIZ, 1375</component>
+      <component name="city">Duque de Caxias</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">25085-008</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>WASHINGTON LUIZ, 1375</street_address>
+    <city>Duque de Caxias</city>
+    <region>RJ</region>
+    <postal_code>25085-008</postal_code>
     <country>Brazil</country>
   </listing>
   <listing>
@@ -8865,6 +8435,291 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <country>Brazil</country>
   </listing>
   <listing>
+    <vehicle_id>2926631</vehicle_id>
+    <title>Mitsubishi ECLIPSE CROSS 1.5 MIVEC TURBO GASOLINA HPE CVT</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Mitsubishi%20ECLIPSE%20CROSS%201.5%20MIVEC%20TURBO%20GASOLINA%20HPE%20CVT%202022%20%28c%C3%B3d.%202926631%29.%20%5BCATALOGO-META-RAION-BARRA%5D</url>
+    <make>Mitsubishi</make>
+    <model>ECLIPSE CROSS</model>
+    <year>2022</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>60058</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>103890.00 BRL</price>
+    <exterior_color>Cinza</exterior_color>
+    <fuel_type>GASOLINE</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SUV</body_style>
+    <trim>1.5 MIVEC TURBO GASOLINA HPE CVT</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Mitsubishi Raion - Barra</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2926631.jpg?v=d661538f</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/bWpb1ker6dN0LQB1MLvX3KLmkR4MPbak.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/RDs64qfu3rwHoRxWrWuKjeOMlmrUksCw.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/dYQCAmjTfa4NjYUP3da4jDbLFZ6w7cuO.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/8rqebDv2uURlzhAbvsIHB0Hp1LLLGQhC.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/yDbBjXto9dExpoQAsbVzAZsYVK1lCqDe.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/Sj73tGbIvP1YrNZdc1jJuLQs8pFxMWhv.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/KeKrlDqrkQlx8jOXiSYOPNQibvFyV48v.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/seK1lCnzvtux6a3F24UA9u3XHW9VqABv.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/ISRTKYb4XuXsPxTpeS4JXZmddtYfphHq.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/DSDJs5SkgHPE6LDxkxvDTI7goofuUEJA.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/XKCneCBfSQ2emPdQE23QWeApy16szI1g.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/MGcv1dLmzd6PZ37DgYeHVZoYzgcq5oKQ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/FkAJhPrVgGpN4nZhj2e5hcHxjBxPPGjq.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/vkPdrgVklLZTneSq4hgF4SLMOvDp6CHL.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/T7tGVYvebm8xkSSfz58VxrcCB8RZjFWt.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2926631/photos/k1ykiPpwl9vR1AAop5zeZsHoPceDYPFW.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">Av das Américas, 1730</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">22640-101</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>Av das Américas, 1730</street_address>
+    <city>Rio de Janeiro</city>
+    <region>RJ</region>
+    <postal_code>22640-101</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
+    <vehicle_id>2933119</vehicle_id>
+    <title>Nissan SENTRA 2.0 16V GASOLINA ADVANCE XTRONIC</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/552135045060?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Nissan%20SENTRA%202.0%2016V%20GASOLINA%20ADVANCE%20XTRONIC%202025%20%28c%C3%B3d.%202933119%29.%20%5BCATALOGO-META-RAION-BARRA%5D</url>
+    <make>Nissan</make>
+    <model>SENTRA</model>
+    <year>2025</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>42000</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>104890.00 BRL</price>
+    <exterior_color>Cinza</exterior_color>
+    <fuel_type>GASOLINE</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SEDAN</body_style>
+    <trim>2.0 16V GASOLINA ADVANCE XTRONIC</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Mitsubishi Raion - Barra</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2933119.jpg?v=b944b96c</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/tza2moBVe3Y6VovWhAxc1Od7yIL393Pn.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/xAqolghvua0OBDCl4mLIgvEx0Z2rvxCp.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/SSHyF10Rzw1RjuVDofJTxc5nAHzoT9vP.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/Re9yvkwUHDCgXKVJsUDBRSBtwmdefjSh.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/SUwvX5Xj0fhkpNi2hALCAJR5TeQfFEMb.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/3OnOQLOD5Dvgp14Zv7ctcNwRctmCdKgq.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/xLEY93sK4yw7hhbQV6ZMuXMpXGMbG2fJ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/1uEOtVmhCSirNQ2Zbjy5W0ONk0XWEFjJ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/Pap8O7u8JyC8QMziqanjI0v0OkS5xEGR.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/pHRjr5w3YGOQr17hpQ7fXj5aTlXacOJm.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/5SB3RloEEV6sWbDosB6FRHdDTB4Bj24o.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/eJnj5dqovTyM16KQh6EBvXxrHaUJ271c.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/0NWLUkQHTanyIdTBSVvQTMJB83sPIzIA.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6698/vehicles/2933119/photos/nMEEMjoElHBzuXn3KdTffa4UNyYHmqSm.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">Av das Américas, 1730</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">22640-101</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>Av das Américas, 1730</street_address>
+    <city>Rio de Janeiro</city>
+    <region>RJ</region>
+    <postal_code>22640-101</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
+    <vehicle_id>2945833</vehicle_id>
+    <title>Fiat FASTBACK 1.0 TURBO 200 FLEX IMPETUS CVT</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/5521966300557?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Fiat%20FASTBACK%201.0%20TURBO%20200%20FLEX%20IMPETUS%20CVT%202024%20%28c%C3%B3d.%202945833%29.%20%5BCATALOGO-META-ZEEKR-BARRA%5D</url>
+    <make>Fiat</make>
+    <model>FASTBACK</model>
+    <year>2024</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>22500</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>102890.00 BRL</price>
+    <exterior_color>Branco</exterior_color>
+    <fuel_type>FLEX</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SUV</body_style>
+    <trim>1.0 TURBO 200 FLEX IMPETUS CVT</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Raion ZEEKR - Barra</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2945833.jpg?v=37647fdb</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-WwlAy0EHU7S2xOeZsH887PKtOW2tBODu.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-YLhZPCDHdKGgCyDaxWAX698RFRkaqr0A.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-wYJ1VdY4d3pUeLYYpZHBag5L2EhWe7tc.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-JyhuPJQqKd1WDA4X7LkP94kmgsp9UCyf.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-muaH7JC2GpuRWJYQfbIQ2XAWhTW9QJhb.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-F3yarPza7qauF9dAt8qLqmNGcUTwhDSy.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-DcAYo3Cg2W6iK6KR2cIESE5fsiCEuCsJ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-ck7gMzEz6dWeYm79tNISqWoECsSane3g.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-ZW6iRwBCjthuf1DxjDZSSsbfjjyVID5Z.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-VVukpO0FjFnT3ig6sdjByT7aOfaB5nCX.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-0nkk81MNvZ3Z9jbcW7L9JG6QbGFIFFt4.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-TgQ6RiiOYO5p9bTEy9guNkElEhbk5PBQ.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-qhVZIKAK387lA7aogSJOG2OeGaA0z48h.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-yjfyELRCj9Rq7KSgYd0Pvv4cJLa0T71k.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-WW5cGSWCHxlVl5MbU4cxi0DgEuMvwXlh.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-zgEOQzmLgVl4Xq6STLqLfCZy5UgB45PE.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-j7LEJalu01M9tRXRiS1GLkbGCDdGSfQE.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-SRsT2nwd1Orn3M5OGnGgQSJuN6nGZQxi.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-JgYbpTNjeIr9uvUB2qGCyQFqVthGToMG.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-p6xY3LyFWfuOLPCYAmAm9DwdkKlefl1A.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-NbSWMnU52PBFRGZHLH3qK7gGsjy4HDPm.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2945833/photos/app-photos-GftR6nQr7usKXRXr2Bdpi0D3y9WTYQ4h.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">Avenida das Américas, 1650</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">22640-101</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>Avenida das Américas, 1650</street_address>
+    <city>Rio de Janeiro</city>
+    <region>RJ</region>
+    <postal_code>22640-101</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
     <vehicle_id>2949193</vehicle_id>
     <title>Nissan VERSA 1.6 16V FLEX ADVANCE XTRONIC</title>
     <description>Somos um grupo de 13 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
@@ -8938,6 +8793,100 @@ Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
     <city>Nova Iguaçu</city>
     <region>RJ</region>
     <postal_code>26210-210</postal_code>
+    <country>Brazil</country>
+  </listing>
+  <listing>
+    <vehicle_id>2957797</vehicle_id>
+    <title>Zeekr X 66 Kw Elétrico Flagship Awd</title>
+    <description>Somos um grupo de 14 concessionárias que representam as marcas Mitsubishi, Nissan, Suzuki, Zeekr e Royal Enfield. Há 25 anos no mercado automotivo. 
+Contamos com uma equipe especializada para atendimento presencial e online. 
+ 
+Todos os nossos veículos possuem Vistoria Cautelar. 
+ 
+Venha escolher seu novo veículo! 
+Reservamo-nos o direito de corrigir qualquer erro de digitação.</description>
+    <url>https://wa.me/5521966300557?text=Ol%C3%A1%21%20Tenho%20interesse%20neste%20ve%C3%ADculo%20que%20vi%20no%20an%C3%BAncio%3A%20Zeekr%20X%2066%20Kw%20El%C3%A9trico%20Flagship%20Awd%202025%20%28c%C3%B3d.%202957797%29.%20%5BCATALOGO-META-ZEEKR-BARRA%5D</url>
+    <make>Zeekr</make>
+    <model>X</model>
+    <year>2025</year>
+    <mileage>
+      <unit>KM</unit>
+      <value>10200</value>
+    </mileage>
+    <state_of_vehicle>USED</state_of_vehicle>
+    <price>249890.00 BRL</price>
+    <exterior_color>Verde</exterior_color>
+    <fuel_type>ELECTRIC</fuel_type>
+    <transmission>AUTOMATIC</transmission>
+    <body_style>SUV</body_style>
+    <trim>66 Kw Elétrico Flagship Awd</trim>
+    <custom_label_0>VENDIDO</custom_label_0>
+    <dealer_name>Raion ZEEKR - Barra</dealer_name>
+    <image>
+      <url>https://raion.app.br/faixas/2957797.jpg?v=7fd18412</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/B0ptYSJAsAG9ibyQ5uUOMKQrC7iA5fFo.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/S5XoWQ3vsPZxvZXZCtMNdGMs7NQf288B.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/ndguVBt1zBB0CCL959ociNTwyJJVYItj.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/o0AxiiBNw47NT0qyOzjrJOvHe96n9Up2.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/JRJWrirkM4XwQ8R9JXw8IhGcN84NTWEI.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/4rcpKWm3qcwdZFrrUBLSXDYqN1mkEzWi.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/WvmoHKfNIZdaPFfFPEDytQ05p5BYe02C.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/SX4ttPSU0MNedpi8MHbdQsprY1IAXwv7.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/uLSLDFsRCfGQ7Aw3Zae50iTgejh6NNEL.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/1UJiub6bFb3QN6opwtrL6T70O7gQeJts.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/9n0inpoZrReltTMhyMl105zT7hqch6JA.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/1tlevDXH9iNWF2j7AP5vJCzOhI83hRIM.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/FcMsgqpn2o64cbvI2Yn7xxZ4jwTZ0WO5.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/tjgzMz0SgyxMpDtv0VmZH33ubDczryco.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/qFJyTFgL1KHs6wkxZ2mX4EIfiLFU3G0G.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/k7cHjI5uCQg683q7zT2y6BrU8zgjdHSq.jpg</url>
+    </image>
+    <image>
+      <url>https://s3.agsistema.net/6701/vehicles/2957797/photos/DsimZiQZjsD3C91Ji7Ji5ELt6kqUJeGF.jpg</url>
+    </image>
+    <address format="simple">
+      <component name="addr1">Avenida das Américas, 1650</component>
+      <component name="city">Rio de Janeiro</component>
+      <component name="region">RJ</component>
+      <component name="postal_code">22640-101</component>
+      <component name="country">Brazil</component>
+    </address>
+    <street_address>Avenida das Américas, 1650</street_address>
+    <city>Rio de Janeiro</city>
+    <region>RJ</region>
+    <postal_code>22640-101</postal_code>
     <country>Brazil</country>
   </listing>
 </listings>
